@@ -1,0 +1,26 @@
+[0.413s] Invoking command in '/gobilda_sim/ros_ws/build/final': PYTHONPATH=/gobilda_sim/ros_ws/build/final/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/gobilda_sim/ros_ws/install/final/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --editable --build-directory /gobilda_sim/ros_ws/build/final/build --no-deps symlink_data
+[0.581s] running develop
+[0.582s] /usr/lib/python3/dist-packages/setuptools/command/easy_install.py:158: EasyInstallDeprecationWarning: easy_install command is deprecated. Use build and pip and other standards-based tools.
+[0.582s]   warnings.warn(
+[0.670s] running egg_info
+[0.670s] creating final.egg-info
+[0.670s] writing final.egg-info/PKG-INFO
+[0.671s] writing dependency_links to final.egg-info/dependency_links.txt
+[0.671s] writing entry points to final.egg-info/entry_points.txt
+[0.671s] writing requirements to final.egg-info/requires.txt
+[0.671s] writing top-level names to final.egg-info/top_level.txt
+[0.671s] writing manifest file 'final.egg-info/SOURCES.txt'
+[0.672s] reading manifest file 'final.egg-info/SOURCES.txt'
+[0.673s] writing manifest file 'final.egg-info/SOURCES.txt'
+[0.674s] running build_ext
+[0.675s] Creating /gobilda_sim/ros_ws/install/final/lib/python3.10/site-packages/final.egg-link (link to .)
+[0.675s] Installing final script to /gobilda_sim/ros_ws/install/final/lib/final
+[0.676s] 
+[0.676s] Installed /gobilda_sim/ros_ws/build/final
+[0.676s] running symlink_data
+[0.676s] creating /gobilda_sim/ros_ws/install/final/share/ament_index
+[0.676s] creating /gobilda_sim/ros_ws/install/final/share/ament_index/resource_index
+[0.676s] creating /gobilda_sim/ros_ws/install/final/share/ament_index/resource_index/packages
+[0.676s] symbolically linking /gobilda_sim/ros_ws/build/final/resource/final -> /gobilda_sim/ros_ws/install/final/share/ament_index/resource_index/packages
+[0.676s] symbolically linking /gobilda_sim/ros_ws/build/final/package.xml -> /gobilda_sim/ros_ws/install/final/share/final
+[0.696s] Invoked command in '/gobilda_sim/ros_ws/build/final' returned '0': PYTHONPATH=/gobilda_sim/ros_ws/build/final/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/gobilda_sim/ros_ws/install/final/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --editable --build-directory /gobilda_sim/ros_ws/build/final/build --no-deps symlink_data

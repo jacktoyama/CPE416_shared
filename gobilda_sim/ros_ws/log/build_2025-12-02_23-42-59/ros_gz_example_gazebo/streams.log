@@ -1,0 +1,260 @@
+[0.008s] Invoking command in '/gobilda_sim/ros_ws/build/ros_gz_example_gazebo': AMENT_PREFIX_PATH=/gobilda_sim/ros_ws/install/ros_gz_example_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/gobilda_sim/ros_ws/install/ros_gz_example_description:/opt/ros/humble IGN_GAZEBO_RESOURCE_PATH=/gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/models /usr/bin/cmake /gobilda_sim/ros_ws/src/ros_gz_project/ros_gz_example_gazebo -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/gobilda_sim/ros_ws/install/ros_gz_example_gazebo
+[0.096s] -- The C compiler identification is GNU 11.4.0
+[0.152s] -- The CXX compiler identification is GNU 11.4.0
+[0.159s] -- Detecting C compiler ABI info
+[0.256s] -- Detecting C compiler ABI info - done
+[0.263s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.263s] -- Detecting C compile features
+[0.263s] -- Detecting C compile features - done
+[0.266s] -- Detecting CXX compiler ABI info
+[0.366s] -- Detecting CXX compiler ABI info - done
+[0.372s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.373s] -- Detecting CXX compile features
+[0.373s] -- Detecting CXX compile features - done
+[0.379s] -- Found ament_cmake: 1.3.10 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.602s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.674s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.701s] -- Found ros_gz_example_description: 0.0.0 (/gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/cmake)
+[0.730s] -- Looking for ignition-plugin1 -- found version 1.4.0
+[0.731s] -- Searching for dependencies of ignition-plugin1
+[0.735s] -- Searching for <ignition-plugin1> component [register]
+[0.741s] -- Looking for ignition-plugin1-register -- found version 1.4.0
+[0.742s] -- Searching for dependencies of ignition-plugin1-register
+[0.748s] -- Looking for ignition-common4 -- found version 4.7.0
+[0.749s] -- Searching for dependencies of ignition-common4
+[0.751s] -- Looking for dlfcn.h - found
+[0.764s] -- Looking for libdl - found
+[0.766s] -- Found DL: TRUE  
+[0.783s] -- Checking for module 'uuid'
+[0.809s] --   Found uuid, version 2.37.2
+[0.854s] -- Found UUID: TRUE  
+[0.856s] -- Searching for <ignition-common4> component [profiler]
+[0.859s] -- Looking for ignition-common4-profiler -- found version 4.7.0
+[0.860s] -- Searching for dependencies of ignition-common4-profiler
+[0.865s] -- Looking for ignition-gazebo6 -- found version 6.16.0
+[0.866s] -- Searching for dependencies of ignition-gazebo6
+[0.870s] -- Looking for sdformat12 -- found version 12.7.2
+[0.871s] -- Searching for dependencies of sdformat12
+[0.877s] -- Checking for module 'tinyxml2'
+[0.894s] --   Found tinyxml2, version 9.0.0
+[0.934s] -- Looking for ignition-math6 -- found version 6.15.1
+[0.934s] -- Searching for dependencies of ignition-math6
+[0.940s] -- Looking for ignition-utils1 -- found version 1.5.1
+[0.940s] -- Searching for dependencies of ignition-utils1
+[0.943s] -- Looking for ignition-plugin1 -- found version 1.4.0
+[0.944s] -- Searching for dependencies of ignition-plugin1
+[0.944s] -- Searching for <ignition-plugin1> component [loader]
+[0.947s] -- Looking for ignition-plugin1-loader -- found version 1.4.0
+[0.948s] -- Searching for dependencies of ignition-plugin1-loader
+[0.948s] -- Searching for <ignition-plugin1> component [register]
+[0.952s] -- Looking for ignition-transport11 -- found version 11.4.1
+[0.952s] -- Searching for dependencies of ignition-transport11
+[1.176s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") 
+[1.190s] -- Config-file not installed for ZeroMQ -- checking for pkg-config
+[1.195s] -- Checking for module 'libzmq >= 4'
+[1.209s] --   Found libzmq , version 4.3.4
+[1.238s] -- Found ZeroMQ: TRUE (Required is at least version "4") 
+[1.248s] -- Looking for ignition-utils1 -- found version 1.5.1
+[1.248s] -- Searching for dependencies of ignition-utils1
+[1.248s] -- Searching for <ignition-utils1> component [cli]
+[1.251s] -- Looking for ignition-utils1-cli -- found version 1.5.1
+[1.251s] -- Searching for dependencies of ignition-utils1-cli
+[1.254s] -- Looking for ignition-msgs8 -- found version 8.7.0
+[1.254s] -- Searching for dependencies of ignition-msgs8
+[1.271s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found suitable version "3.12.4", minimum required is "3") 
+[1.271s] -- Looking for ignition-math6 -- found version 6.15.1
+[1.281s] -- Searching for <ignition-transport11> component [log]
+[1.283s] -- Looking for ignition-transport11-log -- found version 11.4.1
+[1.284s] -- Searching for dependencies of ignition-transport11-log
+[1.284s] -- Searching for <ignition-transport11> component [parameters]
+[1.287s] -- Looking for ignition-transport11-parameters -- found version 11.4.1
+[1.287s] -- Searching for dependencies of ignition-transport11-parameters
+[1.288s] -- Looking for ignition-msgs8 -- found version 8.7.0
+[1.289s] -- Looking for ignition-common4 -- found version 4.7.0
+[1.289s] -- Searching for dependencies of ignition-common4
+[1.289s] -- Looking for dlfcn.h - found
+[1.289s] -- Looking for libdl - found
+[1.296s] -- Searching for <ignition-common4> component [profiler]
+[1.296s] -- Searching for <ignition-common4> component [events]
+[1.299s] -- Looking for ignition-common4-events -- found version 4.7.0
+[1.299s] -- Searching for dependencies of ignition-common4-events
+[1.300s] -- Looking for ignition-math6 -- found version 6.15.1
+[1.301s] -- Searching for <ignition-common4> component [av]
+[1.303s] -- Looking for ignition-common4-av -- found version 4.7.0
+[1.304s] -- Searching for dependencies of ignition-common4-av
+[1.308s] -- Checking for module 'libswscale'
+[1.318s] --   Found libswscale, version 5.9.100
+[1.346s] -- Found SWSCALE: TRUE  
+[1.351s] -- Checking for module 'libavdevice >= 56.4.100'
+[1.363s] --   Found libavdevice , version 58.13.100
+[1.391s] -- Found AVDEVICE: TRUE (Required is at least version "56.4.100") 
+[1.398s] -- Checking for module 'libavformat'
+[1.429s] --   Found libavformat, version 58.76.100
+[1.508s] -- Found AVFORMAT: TRUE  
+[1.514s] -- Checking for module 'libavcodec'
+[1.527s] --   Found libavcodec, version 58.134.100
+[1.556s] -- Found AVCODEC: TRUE  
+[1.561s] -- Checking for module 'libavutil'
+[1.571s] --   Found libavutil, version 56.70.100
+[1.600s] -- Found AVUTIL: TRUE  
+[1.603s] -- Looking for ignition-fuel_tools7 -- found version 7.3.0
+[1.604s] -- Searching for dependencies of ignition-fuel_tools7
+[1.695s] -- Found CURL: /usr/lib/x86_64-linux-gnu/libcurl.so (found version "7.81.0")  
+[1.709s] -- Checking for module 'jsoncpp'
+[1.723s] --   Found jsoncpp, version 1.9.5
+[1.755s] -- Found JSONCPP: TRUE  
+[1.762s] -- Checking for module 'libzip'
+[1.776s] --   Found libzip, version 1.7.3
+[1.815s] -- Found ZIP: TRUE  
+[1.815s] -- Looking for ignition-common4 -- found version 4.7.0
+[1.816s] -- Looking for ignition-math6 -- found version 6.15.1
+[1.816s] -- Looking for ignition-msgs8 -- found version 8.7.0
+[1.820s] -- Looking for ignition-gui6 -- found version 6.8.0
+[1.821s] -- Searching for dependencies of ignition-gui6
+[1.845s] -- Looking for ignition-math6 -- found version 6.15.1
+[1.846s] -- Looking for ignition-common4 -- found version 4.7.0
+[1.846s] -- Looking for ignition-plugin1 -- found version 1.4.0
+[1.847s] -- Looking for ignition-transport11 -- found version 11.4.1
+[1.851s] -- Looking for ignition-rendering6 -- found version 6.6.3
+[1.851s] -- Searching for dependencies of ignition-rendering6
+[1.851s] -- Looking for ignition-math6 -- found version 6.15.1
+[1.852s] -- Searching for dependencies of ignition-math6
+[1.852s] -- Searching for <ignition-math6> component [eigen3]
+[1.855s] -- Looking for ignition-math6-eigen3 -- found version 6.15.1
+[1.856s] -- Searching for dependencies of ignition-math6-eigen3
+[1.866s] -- Looking for ignition-common4 -- found version 4.7.0
+[1.866s] -- Searching for dependencies of ignition-common4
+[1.866s] -- Looking for dlfcn.h - found
+[1.866s] -- Looking for libdl - found
+[1.879s] -- Searching for <ignition-common4> component [graphics]
+[1.884s] -- Looking for ignition-common4-graphics -- found version 4.7.0
+[1.884s] -- Searching for dependencies of ignition-common4-graphics
+[1.885s] -- Looking for ignition-math6 -- found version 6.15.1
+[1.885s] -- Looking for ignition-utils1 -- found version 1.5.1
+[1.887s] -- Searching for <ignition-common4> component [events]
+[1.887s] -- Looking for ignition-plugin1 -- found version 1.4.0
+[1.888s] -- Searching for dependencies of ignition-plugin1
+[1.888s] -- Searching for <ignition-plugin1> component [all]
+[1.891s] -- Looking for all libraries of ignition-plugin1 -- found version 1.4.0
+[1.891s] -- Looking for ignition-plugin1 -- found version 1.4.0
+[1.894s] -- Looking for ignition-msgs8 -- found version 8.7.0
+[1.949s] -- Looking for ignition-physics5 -- found version 5.3.2
+[1.949s] -- Searching for dependencies of ignition-physics5
+[1.950s] -- Looking for ignition-math6 -- found version 6.15.1
+[1.950s] -- Looking for ignition-plugin1 -- found version 1.4.0
+[1.951s] -- Looking for ignition-utils1 -- found version 1.5.1
+[1.953s] -- Searching for <ignition-physics5> component [heightmap]
+[1.956s] -- Looking for ignition-physics5-heightmap -- found version 5.3.2
+[1.957s] -- Searching for dependencies of ignition-physics5-heightmap
+[1.957s] -- Looking for ignition-common4 -- found version 4.7.0
+[1.958s] -- Searching for <ignition-physics5> component [mesh]
+[1.961s] -- Looking for ignition-physics5-mesh -- found version 5.3.2
+[1.961s] -- Searching for dependencies of ignition-physics5-mesh
+[1.962s] -- Looking for ignition-common4 -- found version 4.7.0
+[1.962s] -- Searching for <ignition-physics5> component [sdf]
+[1.965s] -- Looking for ignition-physics5-sdf -- found version 5.3.2
+[1.965s] -- Searching for dependencies of ignition-physics5-sdf
+[1.966s] -- Looking for sdformat12 -- found version 12.7.2
+[1.970s] -- Looking for ignition-sensors6 -- found version 6.8.0
+[1.970s] -- Searching for dependencies of ignition-sensors6
+[1.987s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") 
+[1.988s] -- Looking for ignition-math6 -- found version 6.15.1
+[1.988s] -- Looking for ignition-common4 -- found version 4.7.0
+[1.989s] -- Looking for ignition-transport11 -- found version 11.4.1
+[1.989s] -- Looking for ignition-rendering6 -- found version 6.6.3
+[1.989s] -- Looking for ignition-msgs8 -- found version 8.7.0
+[1.990s] -- Looking for sdformat12 -- found version 12.7.2
+[1.991s] -- Searching for <ignition-sensors6> component [air_pressure]
+[1.994s] -- Looking for ignition-sensors6-air_pressure -- found version 6.8.0
+[1.994s] -- Searching for dependencies of ignition-sensors6-air_pressure
+[1.995s] -- Searching for <ignition-sensors6> component [altimeter]
+[1.998s] -- Looking for ignition-sensors6-altimeter -- found version 6.8.0
+[1.998s] -- Searching for dependencies of ignition-sensors6-altimeter
+[1.999s] -- Searching for <ignition-sensors6> component [imu]
+[2.002s] -- Looking for ignition-sensors6-imu -- found version 6.8.0
+[2.002s] -- Searching for dependencies of ignition-sensors6-imu
+[2.003s] -- Searching for <ignition-sensors6> component [force_torque]
+[2.006s] -- Looking for ignition-sensors6-force_torque -- found version 6.8.0
+[2.006s] -- Searching for dependencies of ignition-sensors6-force_torque
+[2.008s] -- Searching for <ignition-sensors6> component [logical_camera]
+[2.011s] -- Looking for ignition-sensors6-logical_camera -- found version 6.8.0
+[2.011s] -- Searching for dependencies of ignition-sensors6-logical_camera
+[2.012s] -- Searching for <ignition-sensors6> component [magnetometer]
+[2.015s] -- Looking for ignition-sensors6-magnetometer -- found version 6.8.0
+[2.015s] -- Searching for dependencies of ignition-sensors6-magnetometer
+[2.017s] -- Searching for <ignition-sensors6> component [navsat]
+[2.019s] -- Looking for ignition-sensors6-navsat -- found version 6.8.0
+[2.020s] -- Searching for dependencies of ignition-sensors6-navsat
+[2.021s] -- Searching for <ignition-sensors6> component [rendering]
+[2.023s] -- Looking for ignition-sensors6-rendering -- found version 6.8.0
+[2.023s] -- Searching for dependencies of ignition-sensors6-rendering
+[2.024s] -- Searching for <ignition-sensors6> component [lidar]
+[2.027s] -- Looking for ignition-sensors6-lidar -- found version 6.8.0
+[2.027s] -- Searching for dependencies of ignition-sensors6-lidar
+[2.027s] -- Looking for ignition-sensors6 -- found version 6.8.0
+[2.028s] -- Searching for <ignition-sensors6> component [gpu_lidar]
+[2.031s] -- Looking for ignition-sensors6-gpu_lidar -- found version 6.8.0
+[2.031s] -- Searching for dependencies of ignition-sensors6-gpu_lidar
+[2.031s] -- Looking for ignition-sensors6 -- found version 6.8.0
+[2.032s] -- Searching for <ignition-sensors6> component [camera]
+[2.034s] -- Looking for ignition-sensors6-camera -- found version 6.8.0
+[2.035s] -- Searching for dependencies of ignition-sensors6-camera
+[2.035s] -- Looking for ignition-sensors6 -- found version 6.8.0
+[2.036s] -- Searching for <ignition-sensors6> component [boundingbox_camera]
+[2.039s] -- Looking for ignition-sensors6-boundingbox_camera -- found version 6.8.0
+[2.039s] -- Searching for dependencies of ignition-sensors6-boundingbox_camera
+[2.040s] -- Searching for <ignition-sensors6> component [segmentation_camera]
+[2.043s] -- Looking for ignition-sensors6-segmentation_camera -- found version 6.8.0
+[2.043s] -- Searching for dependencies of ignition-sensors6-segmentation_camera
+[2.044s] -- Searching for <ignition-sensors6> component [depth_camera]
+[2.047s] -- Looking for ignition-sensors6-depth_camera -- found version 6.8.0
+[2.047s] -- Searching for dependencies of ignition-sensors6-depth_camera
+[2.047s] -- Looking for ignition-sensors6 -- found version 6.8.0
+[2.048s] -- Searching for <ignition-sensors6> component [rgbd_camera]
+[2.051s] -- Looking for ignition-sensors6-rgbd_camera -- found version 6.8.0
+[2.051s] -- Searching for dependencies of ignition-sensors6-rgbd_camera
+[2.051s] -- Looking for ignition-sensors6 -- found version 6.8.0
+[2.053s] -- Searching for <ignition-sensors6> component [thermal_camera]
+[2.055s] -- Looking for ignition-sensors6-thermal_camera -- found version 6.8.0
+[2.055s] -- Searching for dependencies of ignition-sensors6-thermal_camera
+[2.056s] -- Looking for ignition-sensors6 -- found version 6.8.0
+[2.057s] -- Looking for ignition-rendering6 -- found version 6.6.3
+[2.058s] -- Looking for ignition-math6 -- found version 6.15.1
+[2.060s] -- Looking for ignition-utils1 -- found version 1.5.1
+[2.081s] -- Found ament_lint_auto: 0.12.11 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[2.138s] -- Configuring done
+[2.168s] -- Generating done
+[2.170s] -- Build files have been written to: /gobilda_sim/ros_ws/build/ros_gz_example_gazebo
+[2.183s] Invoked command in '/gobilda_sim/ros_ws/build/ros_gz_example_gazebo' returned '0': AMENT_PREFIX_PATH=/gobilda_sim/ros_ws/install/ros_gz_example_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/gobilda_sim/ros_ws/install/ros_gz_example_description:/opt/ros/humble IGN_GAZEBO_RESOURCE_PATH=/gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/models /usr/bin/cmake /gobilda_sim/ros_ws/src/ros_gz_project/ros_gz_example_gazebo -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/gobilda_sim/ros_ws/install/ros_gz_example_gazebo
+[2.185s] Invoking command in '/gobilda_sim/ros_ws/build/ros_gz_example_gazebo': AMENT_PREFIX_PATH=/gobilda_sim/ros_ws/install/ros_gz_example_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/gobilda_sim/ros_ws/install/ros_gz_example_description:/opt/ros/humble IGN_GAZEBO_RESOURCE_PATH=/gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/models /usr/bin/cmake --build /gobilda_sim/ros_ws/build/ros_gz_example_gazebo -- -j16 -l16
+[2.232s] [ 50%] [32mBuilding CXX object CMakeFiles/BasicSystem.dir/src/BasicSystem.cc.o[0m
+[2.232s] [ 50%] [32mBuilding CXX object CMakeFiles/FullSystem.dir/src/FullSystem.cc.o[0m
+[5.589s] [ 75%] [32m[1mLinking CXX shared library libBasicSystem.so[0m
+[5.643s] [100%] [32m[1mLinking CXX shared library libFullSystem.so[0m
+[5.827s] [100%] Built target BasicSystem
+[5.831s] [100%] Built target FullSystem
+[5.841s] Invoked command in '/gobilda_sim/ros_ws/build/ros_gz_example_gazebo' returned '0': AMENT_PREFIX_PATH=/gobilda_sim/ros_ws/install/ros_gz_example_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/gobilda_sim/ros_ws/install/ros_gz_example_description:/opt/ros/humble IGN_GAZEBO_RESOURCE_PATH=/gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/models /usr/bin/cmake --build /gobilda_sim/ros_ws/build/ros_gz_example_gazebo -- -j16 -l16
+[5.867s] Invoking command in '/gobilda_sim/ros_ws/build/ros_gz_example_gazebo': AMENT_PREFIX_PATH=/gobilda_sim/ros_ws/install/ros_gz_example_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/gobilda_sim/ros_ws/install/ros_gz_example_description:/opt/ros/humble IGN_GAZEBO_RESOURCE_PATH=/gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/models /usr/bin/cmake --install /gobilda_sim/ros_ws/build/ros_gz_example_gazebo
+[5.873s] -- Install configuration: ""
+[5.873s] -- Execute custom install script
+[5.874s] -- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/lib/ros_gz_example_gazebo/libBasicSystem.so
+[5.883s] -- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/lib/ros_gz_example_gazebo/libFullSystem.so
+[5.891s] -- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/worlds/diff_drive.sdf
+[5.898s] -- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/environment/ros_gz_example_gazebo.dsv
+[5.905s] -- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/environment/ros_gz_example_gazebo.sh
+[5.915s] -- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ament_index/resource_index/package_run_dependencies/ros_gz_example_gazebo
+[5.923s] -- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ament_index/resource_index/parent_prefix_path/ros_gz_example_gazebo
+[5.931s] -- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/environment/ament_prefix_path.sh
+[5.938s] -- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/environment/ament_prefix_path.dsv
+[5.945s] -- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/environment/path.sh
+[5.953s] -- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/environment/path.dsv
+[5.960s] -- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/local_setup.bash
+[5.968s] -- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/local_setup.sh
+[5.976s] -- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/local_setup.zsh
+[5.985s] -- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/local_setup.dsv
+[5.992s] -- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/package.dsv
+[6.000s] -- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ament_index/resource_index/packages/ros_gz_example_gazebo
+[6.008s] -- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/cmake/ros_gz_example_gazeboConfig.cmake
+[6.015s] -- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/cmake/ros_gz_example_gazeboConfig-version.cmake
+[6.022s] -- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/package.xml
+[6.031s] Invoked command in '/gobilda_sim/ros_ws/build/ros_gz_example_gazebo' returned '0': AMENT_PREFIX_PATH=/gobilda_sim/ros_ws/install/ros_gz_example_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/gobilda_sim/ros_ws/install/ros_gz_example_description:/opt/ros/humble IGN_GAZEBO_RESOURCE_PATH=/gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/models /usr/bin/cmake --install /gobilda_sim/ros_ws/build/ros_gz_example_gazebo

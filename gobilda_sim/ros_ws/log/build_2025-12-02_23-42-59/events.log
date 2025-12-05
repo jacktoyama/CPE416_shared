@@ -1,0 +1,479 @@
+[0.000000] (-) TimerEvent: {}
+[0.000529] (final) JobQueued: {'identifier': 'final', 'dependencies': OrderedDict()}
+[0.000591] (ros_gz_example_description) JobQueued: {'identifier': 'ros_gz_example_description', 'dependencies': OrderedDict()}
+[0.000619] (ros_gz_example_gazebo) JobQueued: {'identifier': 'ros_gz_example_gazebo', 'dependencies': OrderedDict([('ros_gz_example_description', '/gobilda_sim/ros_ws/install/ros_gz_example_description')])}
+[0.000638] (ros_gz_example_bringup) JobQueued: {'identifier': 'ros_gz_example_bringup', 'dependencies': OrderedDict([('ros_gz_example_description', '/gobilda_sim/ros_ws/install/ros_gz_example_description'), ('ros_gz_example_gazebo', '/gobilda_sim/ros_ws/install/ros_gz_example_gazebo')])}
+[0.001499] (ros_gz_example_description) JobStarted: {'identifier': 'ros_gz_example_description'}
+[0.007363] (final) JobStarted: {'identifier': 'final'}
+[0.012513] (ros_gz_example_description) JobProgress: {'identifier': 'ros_gz_example_description', 'progress': 'cmake'}
+[0.013133] (ros_gz_example_description) Command: {'cmd': ['/usr/bin/cmake', '/gobilda_sim/ros_ws/src/ros_gz_project/ros_gz_example_description', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/gobilda_sim/ros_ws/install/ros_gz_example_description'], 'cwd': '/gobilda_sim/ros_ws/build/ros_gz_example_description', 'env': OrderedDict([('HOSTNAME', '187e8de614ca'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/gobilda_sim/ros_ws/src'), ('ROS_PYTHON_VERSION', '3'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('DISPLAY', 'novnc:0.0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('PWD', '/gobilda_sim/ros_ws/build/ros_gz_example_description'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.100082] (-) TimerEvent: {}
+[0.167210] (ros_gz_example_description) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.200147] (-) TimerEvent: {}
+[0.278630] (ros_gz_example_description) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.290270] (ros_gz_example_description) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.300257] (-) TimerEvent: {}
+[0.353315] (ros_gz_example_description) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.358606] (ros_gz_example_description) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.359062] (ros_gz_example_description) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.359813] (ros_gz_example_description) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.364045] (ros_gz_example_description) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.400422] (-) TimerEvent: {}
+[0.417950] (final) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/gobilda_sim/ros_ws/build/final/build', '--no-deps', 'symlink_data'], 'cwd': '/gobilda_sim/ros_ws/build/final', 'env': {'HOSTNAME': '187e8de614ca', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/root', 'OLDPWD': '/gobilda_sim/ros_ws/src', 'ROS_PYTHON_VERSION': '3', 'ROS_DISTRO': 'humble', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'DISPLAY': 'novnc:0.0', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'AMENT_PREFIX_PATH': '/opt/ros/humble', 'PWD': '/gobilda_sim/ros_ws/build/final', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/gobilda_sim/ros_ws/build/final/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/gobilda_sim/ros_ws/install/final/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1'}, 'shell': False}
+[0.432258] (ros_gz_example_description) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.437394] (ros_gz_example_description) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.437701] (ros_gz_example_description) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.437935] (ros_gz_example_description) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.445526] (ros_gz_example_description) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.10 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.500557] (-) TimerEvent: {}
+[0.565314] (ros_gz_example_description) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.588350] (final) StdoutLine: {'line': b'running develop\n'}
+[0.589289] (final) StderrLine: {'line': b'/usr/lib/python3/dist-packages/setuptools/command/easy_install.py:158: EasyInstallDeprecationWarning: easy_install command is deprecated. Use build and pip and other standards-based tools.\n'}
+[0.589412] (final) StderrLine: {'line': b'  warnings.warn(\n'}
+[0.600976] (-) TimerEvent: {}
+[0.627530] (ros_gz_example_description) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.673842] (ros_gz_example_description) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.11 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[0.677452] (final) StdoutLine: {'line': b'running egg_info\n'}
+[0.677600] (final) StdoutLine: {'line': b'creating final.egg-info\n'}
+[0.677816] (final) StdoutLine: {'line': b'writing final.egg-info/PKG-INFO\n'}
+[0.677895] (final) StdoutLine: {'line': b'writing dependency_links to final.egg-info/dependency_links.txt\n'}
+[0.678220] (final) StdoutLine: {'line': b'writing entry points to final.egg-info/entry_points.txt\n'}
+[0.678353] (final) StdoutLine: {'line': b'writing requirements to final.egg-info/requires.txt\n'}
+[0.678475] (final) StdoutLine: {'line': b'writing top-level names to final.egg-info/top_level.txt\n'}
+[0.678555] (final) StdoutLine: {'line': b"writing manifest file 'final.egg-info/SOURCES.txt'\n"}
+[0.679538] (final) StdoutLine: {'line': b"reading manifest file 'final.egg-info/SOURCES.txt'\n"}
+[0.679998] (final) StdoutLine: {'line': b"writing manifest file 'final.egg-info/SOURCES.txt'\n"}
+[0.681557] (final) StdoutLine: {'line': b'running build_ext\n'}
+[0.681873] (final) StdoutLine: {'line': b'Creating /gobilda_sim/ros_ws/install/final/lib/python3.10/site-packages/final.egg-link (link to .)\n'}
+[0.682458] (final) StdoutLine: {'line': b'Installing final script to /gobilda_sim/ros_ws/install/final/lib/final\n'}
+[0.682875] (final) StdoutLine: {'line': b'\n'}
+[0.683026] (final) StdoutLine: {'line': b'Installed /gobilda_sim/ros_ws/build/final\n'}
+[0.683234] (final) StdoutLine: {'line': b'running symlink_data\n'}
+[0.683288] (final) StdoutLine: {'line': b'creating /gobilda_sim/ros_ws/install/final/share/ament_index\n'}
+[0.683438] (final) StdoutLine: {'line': b'creating /gobilda_sim/ros_ws/install/final/share/ament_index/resource_index\n'}
+[0.683500] (final) StdoutLine: {'line': b'creating /gobilda_sim/ros_ws/install/final/share/ament_index/resource_index/packages\n'}
+[0.683715] (final) StdoutLine: {'line': b'symbolically linking /gobilda_sim/ros_ws/build/final/resource/final -> /gobilda_sim/ros_ws/install/final/share/ament_index/resource_index/packages\n'}
+[0.683764] (final) StdoutLine: {'line': b'symbolically linking /gobilda_sim/ros_ws/build/final/package.xml -> /gobilda_sim/ros_ws/install/final/share/final\n'}
+[0.701766] (-) TimerEvent: {}
+[0.703269] (final) CommandEnded: {'returncode': 0}
+[0.712436] (final) JobEnded: {'identifier': 'final', 'rc': 0}
+[0.729521] (ros_gz_example_description) StdoutLine: {'line': b'-- Configuring done\n'}
+[0.732737] (ros_gz_example_description) StdoutLine: {'line': b'-- Generating done\n'}
+[0.733638] (ros_gz_example_description) StdoutLine: {'line': b'-- Build files have been written to: /gobilda_sim/ros_ws/build/ros_gz_example_description\n'}
+[0.738209] (ros_gz_example_description) CommandEnded: {'returncode': 0}
+[0.738674] (ros_gz_example_description) JobProgress: {'identifier': 'ros_gz_example_description', 'progress': 'build'}
+[0.738708] (ros_gz_example_description) Command: {'cmd': ['/usr/bin/cmake', '--build', '/gobilda_sim/ros_ws/build/ros_gz_example_description', '--', '-j16', '-l16'], 'cwd': '/gobilda_sim/ros_ws/build/ros_gz_example_description', 'env': OrderedDict([('HOSTNAME', '187e8de614ca'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/gobilda_sim/ros_ws/src'), ('ROS_PYTHON_VERSION', '3'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('DISPLAY', 'novnc:0.0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('PWD', '/gobilda_sim/ros_ws/build/ros_gz_example_description'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.766783] (ros_gz_example_description) CommandEnded: {'returncode': 0}
+[0.786019] (ros_gz_example_description) JobProgress: {'identifier': 'ros_gz_example_description', 'progress': 'install'}
+[0.792779] (ros_gz_example_description) Command: {'cmd': ['/usr/bin/cmake', '--install', '/gobilda_sim/ros_ws/build/ros_gz_example_description'], 'cwd': '/gobilda_sim/ros_ws/build/ros_gz_example_description', 'env': OrderedDict([('HOSTNAME', '187e8de614ca'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/gobilda_sim/ros_ws/src'), ('ROS_PYTHON_VERSION', '3'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('DISPLAY', 'novnc:0.0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('PWD', '/gobilda_sim/ros_ws/build/ros_gz_example_description'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.797980] (ros_gz_example_description) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[0.798410] (ros_gz_example_description) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[0.799482] (ros_gz_example_description) StdoutLine: {'line': b'-- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/models/diff_drive/model.config\n'}
+[0.801941] (-) TimerEvent: {}
+[0.807481] (ros_gz_example_description) StdoutLine: {'line': b'-- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/models/diff_drive/model.sdf\n'}
+[0.822186] (ros_gz_example_description) StdoutLine: {'line': b'-- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/environment/ros_gz_example_description.dsv\n'}
+[0.838605] (ros_gz_example_description) StdoutLine: {'line': b'-- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/environment/ros_gz_example_description.sh\n'}
+[0.857992] (ros_gz_example_description) StdoutLine: {'line': b'-- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ament_index/resource_index/package_run_dependencies/ros_gz_example_description\n'}
+[0.876610] (ros_gz_example_description) StdoutLine: {'line': b'-- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ament_index/resource_index/parent_prefix_path/ros_gz_example_description\n'}
+[0.889668] (ros_gz_example_description) StdoutLine: {'line': b'-- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/environment/ament_prefix_path.sh\n'}
+[0.901429] (ros_gz_example_description) StdoutLine: {'line': b'-- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/environment/ament_prefix_path.dsv\n'}
+[0.902103] (-) TimerEvent: {}
+[0.912567] (ros_gz_example_description) StdoutLine: {'line': b'-- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/environment/path.sh\n'}
+[0.921579] (ros_gz_example_description) StdoutLine: {'line': b'-- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/environment/path.dsv\n'}
+[0.929756] (ros_gz_example_description) StdoutLine: {'line': b'-- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/local_setup.bash\n'}
+[0.937315] (ros_gz_example_description) StdoutLine: {'line': b'-- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/local_setup.sh\n'}
+[0.944713] (ros_gz_example_description) StdoutLine: {'line': b'-- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/local_setup.zsh\n'}
+[0.951629] (ros_gz_example_description) StdoutLine: {'line': b'-- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/local_setup.dsv\n'}
+[0.958961] (ros_gz_example_description) StdoutLine: {'line': b'-- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/package.dsv\n'}
+[0.967037] (ros_gz_example_description) StdoutLine: {'line': b'-- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ament_index/resource_index/packages/ros_gz_example_description\n'}
+[0.974414] (ros_gz_example_description) StdoutLine: {'line': b'-- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/cmake/ros_gz_example_descriptionConfig.cmake\n'}
+[0.981483] (ros_gz_example_description) StdoutLine: {'line': b'-- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/cmake/ros_gz_example_descriptionConfig-version.cmake\n'}
+[0.988077] (ros_gz_example_description) StdoutLine: {'line': b'-- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/package.xml\n'}
+[0.996510] (ros_gz_example_description) CommandEnded: {'returncode': 0}
+[1.002881] (-) TimerEvent: {}
+[1.038465] (ros_gz_example_description) JobEnded: {'identifier': 'ros_gz_example_description', 'rc': 0}
+[1.039935] (ros_gz_example_gazebo) JobStarted: {'identifier': 'ros_gz_example_gazebo'}
+[1.046009] (ros_gz_example_gazebo) JobProgress: {'identifier': 'ros_gz_example_gazebo', 'progress': 'cmake'}
+[1.046231] (ros_gz_example_gazebo) Command: {'cmd': ['/usr/bin/cmake', '/gobilda_sim/ros_ws/src/ros_gz_project/ros_gz_example_gazebo', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/gobilda_sim/ros_ws/install/ros_gz_example_gazebo'], 'cwd': '/gobilda_sim/ros_ws/build/ros_gz_example_gazebo', 'env': OrderedDict([('HOSTNAME', '187e8de614ca'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/gobilda_sim/ros_ws/src'), ('ROS_PYTHON_VERSION', '3'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('DISPLAY', 'novnc:0.0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/gobilda_sim/ros_ws/install/ros_gz_example_description:/opt/ros/humble'), ('IGN_GAZEBO_RESOURCE_PATH', '/gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/models'), ('PWD', '/gobilda_sim/ros_ws/build/ros_gz_example_gazebo'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/gobilda_sim/ros_ws/install/ros_gz_example_description:/opt/ros/humble')]), 'shell': False}
+[1.103371] (-) TimerEvent: {}
+[1.135672] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[1.191642] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[1.198835] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[1.203810] (-) TimerEvent: {}
+[1.295578] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[1.302904] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[1.303257] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[1.303514] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[1.304024] (-) TimerEvent: {}
+[1.306446] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[1.404308] (-) TimerEvent: {}
+[1.406012] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[1.412449] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[1.412902] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[1.413304] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[1.418916] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.10 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[1.504643] (-) TimerEvent: {}
+[1.605199] (-) TimerEvent: {}
+[1.642200] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[1.706203] (-) TimerEvent: {}
+[1.713828] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[1.741305] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Found ros_gz_example_description: 0.0.0 (/gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/cmake)\n'}
+[1.770346] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-plugin1 -- found version 1.4.0\n'}
+[1.771413] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-plugin1\n'}
+[1.774615] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for <ignition-plugin1> component [register]\n'}
+[1.781326] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-plugin1-register -- found version 1.4.0\n'}
+[1.782247] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-plugin1-register\n'}
+[1.787992] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-common4 -- found version 4.7.0\n'}
+[1.789095] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-common4\n'}
+[1.791522] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for dlfcn.h - found\n'}
+[1.804043] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for libdl - found\n'}
+[1.806422] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Found DL: TRUE  \n'}
+[1.806615] (-) TimerEvent: {}
+[1.823202] (ros_gz_example_gazebo) StdoutLine: {'line': b"-- Checking for module 'uuid'\n"}
+[1.848870] (ros_gz_example_gazebo) StdoutLine: {'line': b'--   Found uuid, version 2.37.2\n'}
+[1.893685] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Found UUID: TRUE  \n'}
+[1.895772] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for <ignition-common4> component [profiler]\n'}
+[1.899099] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-common4-profiler -- found version 4.7.0\n'}
+[1.900243] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-common4-profiler\n'}
+[1.905385] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-gazebo6 -- found version 6.16.0\n'}
+[1.905897] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-gazebo6\n'}
+[1.906733] (-) TimerEvent: {}
+[1.909551] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for sdformat12 -- found version 12.7.2\n'}
+[1.910904] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of sdformat12\n'}
+[1.917410] (ros_gz_example_gazebo) StdoutLine: {'line': b"-- Checking for module 'tinyxml2'\n"}
+[1.934217] (ros_gz_example_gazebo) StdoutLine: {'line': b'--   Found tinyxml2, version 9.0.0\n'}
+[1.974017] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[1.974410] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-math6\n'}
+[1.979603] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-utils1 -- found version 1.5.1\n'}
+[1.980203] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-utils1\n'}
+[1.983466] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-plugin1 -- found version 1.4.0\n'}
+[1.984012] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-plugin1\n'}
+[1.984466] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for <ignition-plugin1> component [loader]\n'}
+[1.987491] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-plugin1-loader -- found version 1.4.0\n'}
+[1.987844] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-plugin1-loader\n'}
+[1.988628] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for <ignition-plugin1> component [register]\n'}
+[1.992174] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-transport11 -- found version 11.4.1\n'}
+[1.992417] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-transport11\n'}
+[2.007195] (-) TimerEvent: {}
+[2.107690] (-) TimerEvent: {}
+[2.208048] (-) TimerEvent: {}
+[2.216423] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") \n'}
+[2.230537] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Config-file not installed for ZeroMQ -- checking for pkg-config\n'}
+[2.234849] (ros_gz_example_gazebo) StdoutLine: {'line': b"-- Checking for module 'libzmq >= 4'\n"}
+[2.249379] (ros_gz_example_gazebo) StdoutLine: {'line': b'--   Found libzmq , version 4.3.4\n'}
+[2.277909] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Found ZeroMQ: TRUE (Required is at least version "4") \n'}
+[2.287683] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-utils1 -- found version 1.5.1\n'}
+[2.287900] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-utils1\n'}
+[2.288032] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for <ignition-utils1> component [cli]\n'}
+[2.290678] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-utils1-cli -- found version 1.5.1\n'}
+[2.291048] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-utils1-cli\n'}
+[2.294083] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-msgs8 -- found version 8.7.0\n'}
+[2.294449] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-msgs8\n'}
+[2.308452] (-) TimerEvent: {}
+[2.310770] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found suitable version "3.12.4", minimum required is "3") \n'}
+[2.311498] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[2.320755] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for <ignition-transport11> component [log]\n'}
+[2.323348] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-transport11-log -- found version 11.4.1\n'}
+[2.323767] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-transport11-log\n'}
+[2.324669] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for <ignition-transport11> component [parameters]\n'}
+[2.326769] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-transport11-parameters -- found version 11.4.1\n'}
+[2.327189] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-transport11-parameters\n'}
+[2.328385] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-msgs8 -- found version 8.7.0\n'}
+[2.328920] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-common4 -- found version 4.7.0\n'}
+[2.329157] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-common4\n'}
+[2.329309] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for dlfcn.h - found\n'}
+[2.329358] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for libdl - found\n'}
+[2.336091] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for <ignition-common4> component [profiler]\n'}
+[2.336416] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for <ignition-common4> component [events]\n'}
+[2.339045] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-common4-events -- found version 4.7.0\n'}
+[2.339482] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-common4-events\n'}
+[2.339724] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[2.341345] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for <ignition-common4> component [av]\n'}
+[2.343374] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-common4-av -- found version 4.7.0\n'}
+[2.343766] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-common4-av\n'}
+[2.348268] (ros_gz_example_gazebo) StdoutLine: {'line': b"-- Checking for module 'libswscale'\n"}
+[2.358655] (ros_gz_example_gazebo) StdoutLine: {'line': b'--   Found libswscale, version 5.9.100\n'}
+[2.386028] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Found SWSCALE: TRUE  \n'}
+[2.390827] (ros_gz_example_gazebo) StdoutLine: {'line': b"-- Checking for module 'libavdevice >= 56.4.100'\n"}
+[2.402949] (ros_gz_example_gazebo) StdoutLine: {'line': b'--   Found libavdevice , version 58.13.100\n'}
+[2.408557] (-) TimerEvent: {}
+[2.431453] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Found AVDEVICE: TRUE (Required is at least version "56.4.100") \n'}
+[2.438138] (ros_gz_example_gazebo) StdoutLine: {'line': b"-- Checking for module 'libavformat'\n"}
+[2.468794] (ros_gz_example_gazebo) StdoutLine: {'line': b'--   Found libavformat, version 58.76.100\n'}
+[2.508939] (-) TimerEvent: {}
+[2.548408] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Found AVFORMAT: TRUE  \n'}
+[2.554383] (ros_gz_example_gazebo) StdoutLine: {'line': b"-- Checking for module 'libavcodec'\n"}
+[2.566671] (ros_gz_example_gazebo) StdoutLine: {'line': b'--   Found libavcodec, version 58.134.100\n'}
+[2.596457] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Found AVCODEC: TRUE  \n'}
+[2.601215] (ros_gz_example_gazebo) StdoutLine: {'line': b"-- Checking for module 'libavutil'\n"}
+[2.609035] (-) TimerEvent: {}
+[2.611617] (ros_gz_example_gazebo) StdoutLine: {'line': b'--   Found libavutil, version 56.70.100\n'}
+[2.639752] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Found AVUTIL: TRUE  \n'}
+[2.643414] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-fuel_tools7 -- found version 7.3.0\n'}
+[2.643782] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-fuel_tools7\n'}
+[2.709310] (-) TimerEvent: {}
+[2.734722] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Found CURL: /usr/lib/x86_64-linux-gnu/libcurl.so (found version "7.81.0")  \n'}
+[2.749450] (ros_gz_example_gazebo) StdoutLine: {'line': b"-- Checking for module 'jsoncpp'\n"}
+[2.762805] (ros_gz_example_gazebo) StdoutLine: {'line': b'--   Found jsoncpp, version 1.9.5\n'}
+[2.794645] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Found JSONCPP: TRUE  \n'}
+[2.802223] (ros_gz_example_gazebo) StdoutLine: {'line': b"-- Checking for module 'libzip'\n"}
+[2.809721] (-) TimerEvent: {}
+[2.816344] (ros_gz_example_gazebo) StdoutLine: {'line': b'--   Found libzip, version 1.7.3\n'}
+[2.855078] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Found ZIP: TRUE  \n'}
+[2.855388] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-common4 -- found version 4.7.0\n'}
+[2.855721] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[2.856092] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-msgs8 -- found version 8.7.0\n'}
+[2.860621] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-gui6 -- found version 6.8.0\n'}
+[2.861053] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-gui6\n'}
+[2.884757] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[2.885595] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-common4 -- found version 4.7.0\n'}
+[2.886536] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-plugin1 -- found version 1.4.0\n'}
+[2.887032] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-transport11 -- found version 11.4.1\n'}
+[2.891020] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-rendering6 -- found version 6.6.3\n'}
+[2.891384] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-rendering6\n'}
+[2.891642] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[2.892048] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-math6\n'}
+[2.892208] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for <ignition-math6> component [eigen3]\n'}
+[2.895357] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-math6-eigen3 -- found version 6.15.1\n'}
+[2.895758] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-math6-eigen3\n'}
+[2.905859] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-common4 -- found version 4.7.0\n'}
+[2.906105] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-common4\n'}
+[2.906320] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for dlfcn.h - found\n'}
+[2.906380] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for libdl - found\n'}
+[2.909925] (-) TimerEvent: {}
+[2.918955] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for <ignition-common4> component [graphics]\n'}
+[2.923903] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-common4-graphics -- found version 4.7.0\n'}
+[2.924526] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-common4-graphics\n'}
+[2.924822] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[2.925299] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-utils1 -- found version 1.5.1\n'}
+[2.926849] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for <ignition-common4> component [events]\n'}
+[2.927635] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-plugin1 -- found version 1.4.0\n'}
+[2.927942] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-plugin1\n'}
+[2.928169] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for <ignition-plugin1> component [all]\n'}
+[2.931131] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for all libraries of ignition-plugin1 -- found version 1.4.0\n'}
+[2.931584] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-plugin1 -- found version 1.4.0\n'}
+[2.934484] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-msgs8 -- found version 8.7.0\n'}
+[2.988799] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-physics5 -- found version 5.3.2\n'}
+[2.989283] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-physics5\n'}
+[2.990150] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[2.990446] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-plugin1 -- found version 1.4.0\n'}
+[2.991082] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-utils1 -- found version 1.5.1\n'}
+[2.993223] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for <ignition-physics5> component [heightmap]\n'}
+[2.996239] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-physics5-heightmap -- found version 5.3.2\n'}
+[2.996839] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-physics5-heightmap\n'}
+[2.997108] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-common4 -- found version 4.7.0\n'}
+[2.998156] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for <ignition-physics5> component [mesh]\n'}
+[3.001058] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-physics5-mesh -- found version 5.3.2\n'}
+[3.001428] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-physics5-mesh\n'}
+[3.001768] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-common4 -- found version 4.7.0\n'}
+[3.002544] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for <ignition-physics5> component [sdf]\n'}
+[3.005217] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-physics5-sdf -- found version 5.3.2\n'}
+[3.005593] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-physics5-sdf\n'}
+[3.006086] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for sdformat12 -- found version 12.7.2\n'}
+[3.009982] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-sensors6 -- found version 6.8.0\n'}
+[3.010129] (-) TimerEvent: {}
+[3.010405] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-sensors6\n'}
+[3.027391] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") \n'}
+[3.028110] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[3.028639] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-common4 -- found version 4.7.0\n'}
+[3.028961] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-transport11 -- found version 11.4.1\n'}
+[3.029237] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-rendering6 -- found version 6.6.3\n'}
+[3.029595] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-msgs8 -- found version 8.7.0\n'}
+[3.029932] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for sdformat12 -- found version 12.7.2\n'}
+[3.031422] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for <ignition-sensors6> component [air_pressure]\n'}
+[3.034011] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-sensors6-air_pressure -- found version 6.8.0\n'}
+[3.034487] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-sensors6-air_pressure\n'}
+[3.035532] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for <ignition-sensors6> component [altimeter]\n'}
+[3.038031] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-sensors6-altimeter -- found version 6.8.0\n'}
+[3.038444] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-sensors6-altimeter\n'}
+[3.039448] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for <ignition-sensors6> component [imu]\n'}
+[3.042001] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-sensors6-imu -- found version 6.8.0\n'}
+[3.042401] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-sensors6-imu\n'}
+[3.043533] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for <ignition-sensors6> component [force_torque]\n'}
+[3.045871] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-sensors6-force_torque -- found version 6.8.0\n'}
+[3.046317] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-sensors6-force_torque\n'}
+[3.047847] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for <ignition-sensors6> component [logical_camera]\n'}
+[3.050903] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-sensors6-logical_camera -- found version 6.8.0\n'}
+[3.051161] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-sensors6-logical_camera\n'}
+[3.052430] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for <ignition-sensors6> component [magnetometer]\n'}
+[3.055228] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-sensors6-magnetometer -- found version 6.8.0\n'}
+[3.055649] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-sensors6-magnetometer\n'}
+[3.056912] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for <ignition-sensors6> component [navsat]\n'}
+[3.059261] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-sensors6-navsat -- found version 6.8.0\n'}
+[3.059712] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-sensors6-navsat\n'}
+[3.060735] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for <ignition-sensors6> component [rendering]\n'}
+[3.062968] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-sensors6-rendering -- found version 6.8.0\n'}
+[3.063357] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-sensors6-rendering\n'}
+[3.064253] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for <ignition-sensors6> component [lidar]\n'}
+[3.066735] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-sensors6-lidar -- found version 6.8.0\n'}
+[3.067112] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-sensors6-lidar\n'}
+[3.067405] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-sensors6 -- found version 6.8.0\n'}
+[3.068343] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for <ignition-sensors6> component [gpu_lidar]\n'}
+[3.070776] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-sensors6-gpu_lidar -- found version 6.8.0\n'}
+[3.071182] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-sensors6-gpu_lidar\n'}
+[3.071454] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-sensors6 -- found version 6.8.0\n'}
+[3.072381] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for <ignition-sensors6> component [camera]\n'}
+[3.074695] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-sensors6-camera -- found version 6.8.0\n'}
+[3.075078] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-sensors6-camera\n'}
+[3.075428] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-sensors6 -- found version 6.8.0\n'}
+[3.076425] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for <ignition-sensors6> component [boundingbox_camera]\n'}
+[3.078774] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-sensors6-boundingbox_camera -- found version 6.8.0\n'}
+[3.079192] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-sensors6-boundingbox_camera\n'}
+[3.080105] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for <ignition-sensors6> component [segmentation_camera]\n'}
+[3.082916] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-sensors6-segmentation_camera -- found version 6.8.0\n'}
+[3.083204] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-sensors6-segmentation_camera\n'}
+[3.084336] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for <ignition-sensors6> component [depth_camera]\n'}
+[3.086886] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-sensors6-depth_camera -- found version 6.8.0\n'}
+[3.087232] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-sensors6-depth_camera\n'}
+[3.087514] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-sensors6 -- found version 6.8.0\n'}
+[3.088382] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for <ignition-sensors6> component [rgbd_camera]\n'}
+[3.091059] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-sensors6-rgbd_camera -- found version 6.8.0\n'}
+[3.091343] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-sensors6-rgbd_camera\n'}
+[3.091647] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-sensors6 -- found version 6.8.0\n'}
+[3.092772] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for <ignition-sensors6> component [thermal_camera]\n'}
+[3.095310] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-sensors6-thermal_camera -- found version 6.8.0\n'}
+[3.095636] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-sensors6-thermal_camera\n'}
+[3.096040] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-sensors6 -- found version 6.8.0\n'}
+[3.097560] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-rendering6 -- found version 6.6.3\n'}
+[3.097774] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[3.100225] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Looking for ignition-utils1 -- found version 1.5.1\n'}
+[3.110546] (-) TimerEvent: {}
+[3.121379] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.11 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[3.178425] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Configuring done\n'}
+[3.208321] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Generating done\n'}
+[3.210145] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Build files have been written to: /gobilda_sim/ros_ws/build/ros_gz_example_gazebo\n'}
+[3.210762] (-) TimerEvent: {}
+[3.222719] (ros_gz_example_gazebo) CommandEnded: {'returncode': 0}
+[3.224594] (ros_gz_example_gazebo) JobProgress: {'identifier': 'ros_gz_example_gazebo', 'progress': 'build'}
+[3.224643] (ros_gz_example_gazebo) Command: {'cmd': ['/usr/bin/cmake', '--build', '/gobilda_sim/ros_ws/build/ros_gz_example_gazebo', '--', '-j16', '-l16'], 'cwd': '/gobilda_sim/ros_ws/build/ros_gz_example_gazebo', 'env': OrderedDict([('HOSTNAME', '187e8de614ca'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/gobilda_sim/ros_ws/src'), ('ROS_PYTHON_VERSION', '3'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('DISPLAY', 'novnc:0.0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/gobilda_sim/ros_ws/install/ros_gz_example_description:/opt/ros/humble'), ('IGN_GAZEBO_RESOURCE_PATH', '/gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/models'), ('PWD', '/gobilda_sim/ros_ws/build/ros_gz_example_gazebo'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/gobilda_sim/ros_ws/install/ros_gz_example_description:/opt/ros/humble')]), 'shell': False}
+[3.272469] (ros_gz_example_gazebo) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/BasicSystem.dir/src/BasicSystem.cc.o\x1b[0m\n'}
+[3.272636] (ros_gz_example_gazebo) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/FullSystem.dir/src/FullSystem.cc.o\x1b[0m\n'}
+[3.310970] (-) TimerEvent: {}
+[3.412027] (-) TimerEvent: {}
+[3.513783] (-) TimerEvent: {}
+[3.615318] (-) TimerEvent: {}
+[3.715970] (-) TimerEvent: {}
+[3.817430] (-) TimerEvent: {}
+[3.918800] (-) TimerEvent: {}
+[4.020451] (-) TimerEvent: {}
+[4.121974] (-) TimerEvent: {}
+[4.222342] (-) TimerEvent: {}
+[4.323447] (-) TimerEvent: {}
+[4.423912] (-) TimerEvent: {}
+[4.524723] (-) TimerEvent: {}
+[4.625669] (-) TimerEvent: {}
+[4.726954] (-) TimerEvent: {}
+[4.827642] (-) TimerEvent: {}
+[4.928347] (-) TimerEvent: {}
+[5.028731] (-) TimerEvent: {}
+[5.129144] (-) TimerEvent: {}
+[5.229605] (-) TimerEvent: {}
+[5.330267] (-) TimerEvent: {}
+[5.430891] (-) TimerEvent: {}
+[5.531545] (-) TimerEvent: {}
+[5.632199] (-) TimerEvent: {}
+[5.732598] (-) TimerEvent: {}
+[5.833171] (-) TimerEvent: {}
+[5.933884] (-) TimerEvent: {}
+[6.034541] (-) TimerEvent: {}
+[6.135055] (-) TimerEvent: {}
+[6.235540] (-) TimerEvent: {}
+[6.335967] (-) TimerEvent: {}
+[6.436496] (-) TimerEvent: {}
+[6.536940] (-) TimerEvent: {}
+[6.628648] (ros_gz_example_gazebo) StdoutLine: {'line': b'[ 75%] \x1b[32m\x1b[1mLinking CXX shared library libBasicSystem.so\x1b[0m\n'}
+[6.637087] (-) TimerEvent: {}
+[6.682819] (ros_gz_example_gazebo) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX shared library libFullSystem.so\x1b[0m\n'}
+[6.737307] (-) TimerEvent: {}
+[6.837717] (-) TimerEvent: {}
+[6.867586] (ros_gz_example_gazebo) StdoutLine: {'line': b'[100%] Built target BasicSystem\n'}
+[6.871295] (ros_gz_example_gazebo) StdoutLine: {'line': b'[100%] Built target FullSystem\n'}
+[6.881155] (ros_gz_example_gazebo) CommandEnded: {'returncode': 0}
+[6.906347] (ros_gz_example_gazebo) JobProgress: {'identifier': 'ros_gz_example_gazebo', 'progress': 'install'}
+[6.906931] (ros_gz_example_gazebo) Command: {'cmd': ['/usr/bin/cmake', '--install', '/gobilda_sim/ros_ws/build/ros_gz_example_gazebo'], 'cwd': '/gobilda_sim/ros_ws/build/ros_gz_example_gazebo', 'env': OrderedDict([('HOSTNAME', '187e8de614ca'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/gobilda_sim/ros_ws/src'), ('ROS_PYTHON_VERSION', '3'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('DISPLAY', 'novnc:0.0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/gobilda_sim/ros_ws/install/ros_gz_example_description:/opt/ros/humble'), ('IGN_GAZEBO_RESOURCE_PATH', '/gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/models'), ('PWD', '/gobilda_sim/ros_ws/build/ros_gz_example_gazebo'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/gobilda_sim/ros_ws/install/ros_gz_example_description:/opt/ros/humble')]), 'shell': False}
+[6.912716] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[6.913130] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[6.913906] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/lib/ros_gz_example_gazebo/libBasicSystem.so\n'}
+[6.923039] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/lib/ros_gz_example_gazebo/libFullSystem.so\n'}
+[6.930710] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/worlds/diff_drive.sdf\n'}
+[6.938076] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/environment/ros_gz_example_gazebo.dsv\n'}
+[6.938219] (-) TimerEvent: {}
+[6.945473] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/environment/ros_gz_example_gazebo.sh\n'}
+[6.955347] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ament_index/resource_index/package_run_dependencies/ros_gz_example_gazebo\n'}
+[6.962893] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ament_index/resource_index/parent_prefix_path/ros_gz_example_gazebo\n'}
+[6.970774] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/environment/ament_prefix_path.sh\n'}
+[6.978120] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/environment/ament_prefix_path.dsv\n'}
+[6.984924] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/environment/path.sh\n'}
+[6.993300] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/environment/path.dsv\n'}
+[6.999869] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/local_setup.bash\n'}
+[7.007648] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/local_setup.sh\n'}
+[7.016423] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/local_setup.zsh\n'}
+[7.025327] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/local_setup.dsv\n'}
+[7.032343] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/package.dsv\n'}
+[7.038469] (-) TimerEvent: {}
+[7.039694] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ament_index/resource_index/packages/ros_gz_example_gazebo\n'}
+[7.047881] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/cmake/ros_gz_example_gazeboConfig.cmake\n'}
+[7.055565] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/cmake/ros_gz_example_gazeboConfig-version.cmake\n'}
+[7.062482] (ros_gz_example_gazebo) StdoutLine: {'line': b'-- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/package.xml\n'}
+[7.071548] (ros_gz_example_gazebo) CommandEnded: {'returncode': 0}
+[7.109969] (ros_gz_example_gazebo) JobEnded: {'identifier': 'ros_gz_example_gazebo', 'rc': 0}
+[7.111553] (ros_gz_example_bringup) JobStarted: {'identifier': 'ros_gz_example_bringup'}
+[7.119260] (ros_gz_example_bringup) JobProgress: {'identifier': 'ros_gz_example_bringup', 'progress': 'cmake'}
+[7.120490] (ros_gz_example_bringup) Command: {'cmd': ['/usr/bin/cmake', '/gobilda_sim/ros_ws/src/ros_gz_project/ros_gz_example_bringup', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/gobilda_sim/ros_ws/install/ros_gz_example_bringup'], 'cwd': '/gobilda_sim/ros_ws/build/ros_gz_example_bringup', 'env': OrderedDict([('HOSTNAME', '187e8de614ca'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/gobilda_sim/ros_ws/src'), ('ROS_PYTHON_VERSION', '3'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('DISPLAY', 'novnc:0.0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/gobilda_sim/ros_ws/install/ros_gz_example_gazebo:/gobilda_sim/ros_ws/install/ros_gz_example_description:/opt/ros/humble'), ('IGN_GAZEBO_RESOURCE_PATH', '/gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/worlds:/gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/models'), ('IGN_GAZEBO_PLUGIN_PATH', '/gobilda_sim/ros_ws/install/ros_gz_example_gazebo/lib/ros_gz_example_gazebo'), ('PWD', '/gobilda_sim/ros_ws/build/ros_gz_example_bringup'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/gobilda_sim/ros_ws/install/ros_gz_example_gazebo:/gobilda_sim/ros_ws/install/ros_gz_example_description:/opt/ros/humble')]), 'shell': False}
+[7.138688] (-) TimerEvent: {}
+[7.169230] (ros_gz_example_bringup) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[7.212160] (ros_gz_example_bringup) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[7.218023] (ros_gz_example_bringup) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[7.238868] (-) TimerEvent: {}
+[7.273960] (ros_gz_example_bringup) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[7.279048] (ros_gz_example_bringup) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[7.279319] (ros_gz_example_bringup) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[7.279493] (ros_gz_example_bringup) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[7.281927] (ros_gz_example_bringup) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[7.339067] (-) TimerEvent: {}
+[7.345218] (ros_gz_example_bringup) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[7.355022] (ros_gz_example_bringup) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[7.355810] (ros_gz_example_bringup) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[7.356306] (ros_gz_example_bringup) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[7.358948] (ros_gz_example_bringup) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.10 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[7.439298] (-) TimerEvent: {}
+[7.469874] (ros_gz_example_bringup) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[7.517328] (ros_gz_example_bringup) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[7.537258] (ros_gz_example_bringup) StdoutLine: {'line': b'-- Found ros_gz_example_description: 0.0.0 (/gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/cmake)\n'}
+[7.537601] (ros_gz_example_bringup) StdoutLine: {'line': b'-- Found ros_gz_example_gazebo: 0.0.0 (/gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/cmake)\n'}
+[7.539025] (ros_gz_example_bringup) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.11 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[7.539429] (-) TimerEvent: {}
+[7.587836] (ros_gz_example_bringup) StdoutLine: {'line': b'-- Configuring done\n'}
+[7.590759] (ros_gz_example_bringup) StdoutLine: {'line': b'-- Generating done\n'}
+[7.591399] (ros_gz_example_bringup) StdoutLine: {'line': b'-- Build files have been written to: /gobilda_sim/ros_ws/build/ros_gz_example_bringup\n'}
+[7.595518] (ros_gz_example_bringup) CommandEnded: {'returncode': 0}
+[7.595791] (ros_gz_example_bringup) JobProgress: {'identifier': 'ros_gz_example_bringup', 'progress': 'build'}
+[7.595813] (ros_gz_example_bringup) Command: {'cmd': ['/usr/bin/cmake', '--build', '/gobilda_sim/ros_ws/build/ros_gz_example_bringup', '--', '-j16', '-l16'], 'cwd': '/gobilda_sim/ros_ws/build/ros_gz_example_bringup', 'env': OrderedDict([('HOSTNAME', '187e8de614ca'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/gobilda_sim/ros_ws/src'), ('ROS_PYTHON_VERSION', '3'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('DISPLAY', 'novnc:0.0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/gobilda_sim/ros_ws/install/ros_gz_example_gazebo:/gobilda_sim/ros_ws/install/ros_gz_example_description:/opt/ros/humble'), ('IGN_GAZEBO_RESOURCE_PATH', '/gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/worlds:/gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/models'), ('IGN_GAZEBO_PLUGIN_PATH', '/gobilda_sim/ros_ws/install/ros_gz_example_gazebo/lib/ros_gz_example_gazebo'), ('PWD', '/gobilda_sim/ros_ws/build/ros_gz_example_bringup'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/gobilda_sim/ros_ws/install/ros_gz_example_gazebo:/gobilda_sim/ros_ws/install/ros_gz_example_description:/opt/ros/humble')]), 'shell': False}
+[7.623007] (ros_gz_example_bringup) CommandEnded: {'returncode': 0}
+[7.639567] (-) TimerEvent: {}
+[7.644195] (ros_gz_example_bringup) JobProgress: {'identifier': 'ros_gz_example_bringup', 'progress': 'install'}
+[7.644676] (ros_gz_example_bringup) Command: {'cmd': ['/usr/bin/cmake', '--install', '/gobilda_sim/ros_ws/build/ros_gz_example_bringup'], 'cwd': '/gobilda_sim/ros_ws/build/ros_gz_example_bringup', 'env': OrderedDict([('HOSTNAME', '187e8de614ca'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/gobilda_sim/ros_ws/src'), ('ROS_PYTHON_VERSION', '3'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('DISPLAY', 'novnc:0.0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/gobilda_sim/ros_ws/install/ros_gz_example_gazebo:/gobilda_sim/ros_ws/install/ros_gz_example_description:/opt/ros/humble'), ('IGN_GAZEBO_RESOURCE_PATH', '/gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/worlds:/gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/models'), ('IGN_GAZEBO_PLUGIN_PATH', '/gobilda_sim/ros_ws/install/ros_gz_example_gazebo/lib/ros_gz_example_gazebo'), ('PWD', '/gobilda_sim/ros_ws/build/ros_gz_example_bringup'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/gobilda_sim/ros_ws/install/ros_gz_example_gazebo:/gobilda_sim/ros_ws/install/ros_gz_example_description:/opt/ros/humble')]), 'shell': False}
+[7.649358] (ros_gz_example_bringup) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[7.649835] (ros_gz_example_bringup) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[7.650743] (ros_gz_example_bringup) StdoutLine: {'line': b'-- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_bringup/share/ros_gz_example_bringup/launch/diff_drive.launch.py\n'}
+[7.658211] (ros_gz_example_bringup) StdoutLine: {'line': b'-- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_bringup/share/ros_gz_example_bringup/config/diff_drive.rviz\n'}
+[7.664580] (ros_gz_example_bringup) StdoutLine: {'line': b'-- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_bringup/share/ros_gz_example_bringup/config/ros_gz_example_bridge.yaml\n'}
+[7.671562] (ros_gz_example_bringup) StdoutLine: {'line': b'-- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_bringup/share/ament_index/resource_index/package_run_dependencies/ros_gz_example_bringup\n'}
+[7.678215] (ros_gz_example_bringup) StdoutLine: {'line': b'-- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_bringup/share/ament_index/resource_index/parent_prefix_path/ros_gz_example_bringup\n'}
+[7.685556] (ros_gz_example_bringup) StdoutLine: {'line': b'-- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_bringup/share/ros_gz_example_bringup/environment/ament_prefix_path.sh\n'}
+[7.691998] (ros_gz_example_bringup) StdoutLine: {'line': b'-- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_bringup/share/ros_gz_example_bringup/environment/ament_prefix_path.dsv\n'}
+[7.698251] (ros_gz_example_bringup) StdoutLine: {'line': b'-- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_bringup/share/ros_gz_example_bringup/environment/path.sh\n'}
+[7.704381] (ros_gz_example_bringup) StdoutLine: {'line': b'-- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_bringup/share/ros_gz_example_bringup/environment/path.dsv\n'}
+[7.710957] (ros_gz_example_bringup) StdoutLine: {'line': b'-- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_bringup/share/ros_gz_example_bringup/local_setup.bash\n'}
+[7.717758] (ros_gz_example_bringup) StdoutLine: {'line': b'-- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_bringup/share/ros_gz_example_bringup/local_setup.sh\n'}
+[7.724565] (ros_gz_example_bringup) StdoutLine: {'line': b'-- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_bringup/share/ros_gz_example_bringup/local_setup.zsh\n'}
+[7.731256] (ros_gz_example_bringup) StdoutLine: {'line': b'-- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_bringup/share/ros_gz_example_bringup/local_setup.dsv\n'}
+[7.737795] (ros_gz_example_bringup) StdoutLine: {'line': b'-- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_bringup/share/ros_gz_example_bringup/package.dsv\n'}
+[7.739784] (-) TimerEvent: {}
+[7.744042] (ros_gz_example_bringup) StdoutLine: {'line': b'-- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_bringup/share/ament_index/resource_index/packages/ros_gz_example_bringup\n'}
+[7.750903] (ros_gz_example_bringup) StdoutLine: {'line': b'-- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_bringup/share/ros_gz_example_bringup/cmake/ros_gz_example_bringupConfig.cmake\n'}
+[7.757736] (ros_gz_example_bringup) StdoutLine: {'line': b'-- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_bringup/share/ros_gz_example_bringup/cmake/ros_gz_example_bringupConfig-version.cmake\n'}
+[7.764426] (ros_gz_example_bringup) StdoutLine: {'line': b'-- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_bringup/share/ros_gz_example_bringup/package.xml\n'}
+[7.772593] (ros_gz_example_bringup) CommandEnded: {'returncode': 0}
+[7.798968] (ros_gz_example_bringup) JobEnded: {'identifier': 'ros_gz_example_bringup', 'rc': 0}
+[7.800378] (-) EventReactorShutdown: {}

@@ -1,0 +1,25 @@
+[0.134s] Invoking command in '/gobilda_sim/ros_ws/build/ros_gz_example_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /gobilda_sim/ros_ws/build/ros_gz_example_description -- -j16 -l16
+[1.398s] Invoked command in '/gobilda_sim/ros_ws/build/ros_gz_example_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /gobilda_sim/ros_ws/build/ros_gz_example_description -- -j16 -l16
+[1.540s] Invoking command in '/gobilda_sim/ros_ws/build/ros_gz_example_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /gobilda_sim/ros_ws/build/ros_gz_example_description
+[1.578s] -- Install configuration: ""
+[1.586s] -- Execute custom install script
+[1.587s] -- Up-to-date symlink: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/models/diff_drive/model.config
+[1.589s] -- Up-to-date symlink: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/models/diff_drive/model.sdf
+[1.590s] -- Up-to-date symlink: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/environment/ros_gz_example_description.dsv
+[1.592s] -- Up-to-date symlink: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/environment/ros_gz_example_description.sh
+[1.593s] -- Up-to-date symlink: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ament_index/resource_index/package_run_dependencies/ros_gz_example_description
+[1.594s] -- Up-to-date symlink: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ament_index/resource_index/parent_prefix_path/ros_gz_example_description
+[1.594s] -- Up-to-date symlink: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/environment/ament_prefix_path.sh
+[1.604s] -- Up-to-date symlink: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/environment/ament_prefix_path.dsv
+[1.604s] -- Up-to-date symlink: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/environment/path.sh
+[1.604s] -- Up-to-date symlink: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/environment/path.dsv
+[1.604s] -- Up-to-date symlink: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/local_setup.bash
+[1.604s] -- Up-to-date symlink: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/local_setup.sh
+[1.604s] -- Up-to-date symlink: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/local_setup.zsh
+[1.605s] -- Up-to-date symlink: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/local_setup.dsv
+[1.605s] -- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/package.dsv
+[1.634s] -- Up-to-date symlink: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ament_index/resource_index/packages/ros_gz_example_description
+[1.635s] -- Up-to-date symlink: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/cmake/ros_gz_example_descriptionConfig.cmake
+[1.638s] -- Up-to-date symlink: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/cmake/ros_gz_example_descriptionConfig-version.cmake
+[1.638s] -- Up-to-date symlink: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/package.xml
+[1.643s] Invoked command in '/gobilda_sim/ros_ws/build/ros_gz_example_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /gobilda_sim/ros_ws/build/ros_gz_example_description

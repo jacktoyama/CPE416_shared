@@ -1,0 +1,27 @@
+[0.493s] Invoking command in '/gobilda_sim/build/final': PYTHONPATH=/gobilda_sim/build/final/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/gobilda_sim/install/final/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --editable --build-directory /gobilda_sim/build/final/build --no-deps symlink_data
+[0.680s] running develop
+[0.682s] /usr/lib/python3/dist-packages/setuptools/command/easy_install.py:158: EasyInstallDeprecationWarning: easy_install command is deprecated. Use build and pip and other standards-based tools.
+[0.682s]   warnings.warn(
+[0.778s] running egg_info
+[0.778s] creating final.egg-info
+[0.778s] writing final.egg-info/PKG-INFO
+[0.779s] writing dependency_links to final.egg-info/dependency_links.txt
+[0.779s] writing entry points to final.egg-info/entry_points.txt
+[0.779s] writing requirements to final.egg-info/requires.txt
+[0.779s] writing top-level names to final.egg-info/top_level.txt
+[0.779s] writing manifest file 'final.egg-info/SOURCES.txt'
+[0.781s] reading manifest file 'final.egg-info/SOURCES.txt'
+[0.782s] writing manifest file 'final.egg-info/SOURCES.txt'
+[0.783s] running build_ext
+[0.783s] Creating /gobilda_sim/install/final/lib/python3.10/site-packages/final.egg-link (link to .)
+[0.783s] Installing control script to /gobilda_sim/install/final/lib/final
+[0.784s] Installing map script to /gobilda_sim/install/final/lib/final
+[0.784s] 
+[0.784s] Installed /gobilda_sim/build/final
+[0.784s] running symlink_data
+[0.784s] creating /gobilda_sim/install/final/share/ament_index
+[0.784s] creating /gobilda_sim/install/final/share/ament_index/resource_index
+[0.784s] creating /gobilda_sim/install/final/share/ament_index/resource_index/packages
+[0.785s] symbolically linking /gobilda_sim/build/final/resource/final -> /gobilda_sim/install/final/share/ament_index/resource_index/packages
+[0.785s] symbolically linking /gobilda_sim/build/final/package.xml -> /gobilda_sim/install/final/share/final
+[0.810s] Invoked command in '/gobilda_sim/build/final' returned '0': PYTHONPATH=/gobilda_sim/build/final/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/gobilda_sim/install/final/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --editable --build-directory /gobilda_sim/build/final/build --no-deps symlink_data

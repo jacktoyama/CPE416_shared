@@ -1,0 +1,4 @@
+[console_scripts]
+control = final.final_control:main
+map = final.final_map:main
+

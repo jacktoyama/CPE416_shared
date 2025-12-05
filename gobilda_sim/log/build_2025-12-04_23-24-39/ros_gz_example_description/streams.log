@@ -1,0 +1,46 @@
+[0.028s] Invoking command in '/gobilda_sim/build/ros_gz_example_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /gobilda_sim/ros_ws/src/ros_gz_project/ros_gz_example_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/gobilda_sim/install/ros_gz_example_description
+[0.273s] -- The C compiler identification is GNU 11.4.0
+[0.390s] -- The CXX compiler identification is GNU 11.4.0
+[0.401s] -- Detecting C compiler ABI info
+[0.471s] -- Detecting C compiler ABI info - done
+[0.477s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.477s] -- Detecting C compile features
+[0.478s] -- Detecting C compile features - done
+[0.483s] -- Detecting CXX compiler ABI info
+[0.556s] -- Detecting CXX compiler ABI info - done
+[0.562s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.562s] -- Detecting CXX compile features
+[0.563s] -- Detecting CXX compile features - done
+[0.571s] -- Found ament_cmake: 1.3.10 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.698s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.774s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.816s] -- Found ament_lint_auto: 0.12.11 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.873s] -- Configuring done
+[0.877s] -- Generating done
+[0.877s] -- Build files have been written to: /gobilda_sim/build/ros_gz_example_description
+[0.882s] Invoked command in '/gobilda_sim/build/ros_gz_example_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /gobilda_sim/ros_ws/src/ros_gz_project/ros_gz_example_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/gobilda_sim/install/ros_gz_example_description
+[0.885s] Invoking command in '/gobilda_sim/build/ros_gz_example_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /gobilda_sim/build/ros_gz_example_description -- -j16 -l16
+[0.919s] Invoked command in '/gobilda_sim/build/ros_gz_example_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /gobilda_sim/build/ros_gz_example_description -- -j16 -l16
+[0.949s] Invoking command in '/gobilda_sim/build/ros_gz_example_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /gobilda_sim/build/ros_gz_example_description
+[0.954s] -- Install configuration: ""
+[0.954s] -- Execute custom install script
+[0.955s] -- Symlinking: /gobilda_sim/install/ros_gz_example_description/share/ros_gz_example_description/models/diff_drive/model.config
+[0.963s] -- Symlinking: /gobilda_sim/install/ros_gz_example_description/share/ros_gz_example_description/models/diff_drive/model.sdf
+[0.970s] -- Symlinking: /gobilda_sim/install/ros_gz_example_description/share/ros_gz_example_description/environment/ros_gz_example_description.dsv
+[0.977s] -- Symlinking: /gobilda_sim/install/ros_gz_example_description/share/ros_gz_example_description/environment/ros_gz_example_description.sh
+[0.984s] -- Symlinking: /gobilda_sim/install/ros_gz_example_description/share/ament_index/resource_index/package_run_dependencies/ros_gz_example_description
+[0.992s] -- Symlinking: /gobilda_sim/install/ros_gz_example_description/share/ament_index/resource_index/parent_prefix_path/ros_gz_example_description
+[1.000s] -- Symlinking: /gobilda_sim/install/ros_gz_example_description/share/ros_gz_example_description/environment/ament_prefix_path.sh
+[1.007s] -- Symlinking: /gobilda_sim/install/ros_gz_example_description/share/ros_gz_example_description/environment/ament_prefix_path.dsv
+[1.016s] -- Symlinking: /gobilda_sim/install/ros_gz_example_description/share/ros_gz_example_description/environment/path.sh
+[1.023s] -- Symlinking: /gobilda_sim/install/ros_gz_example_description/share/ros_gz_example_description/environment/path.dsv
+[1.030s] -- Symlinking: /gobilda_sim/install/ros_gz_example_description/share/ros_gz_example_description/local_setup.bash
+[1.037s] -- Symlinking: /gobilda_sim/install/ros_gz_example_description/share/ros_gz_example_description/local_setup.sh
+[1.044s] -- Symlinking: /gobilda_sim/install/ros_gz_example_description/share/ros_gz_example_description/local_setup.zsh
+[1.051s] -- Symlinking: /gobilda_sim/install/ros_gz_example_description/share/ros_gz_example_description/local_setup.dsv
+[1.058s] -- Symlinking: /gobilda_sim/install/ros_gz_example_description/share/ros_gz_example_description/package.dsv
+[1.066s] -- Symlinking: /gobilda_sim/install/ros_gz_example_description/share/ament_index/resource_index/packages/ros_gz_example_description
+[1.074s] -- Symlinking: /gobilda_sim/install/ros_gz_example_description/share/ros_gz_example_description/cmake/ros_gz_example_descriptionConfig.cmake
+[1.082s] -- Symlinking: /gobilda_sim/install/ros_gz_example_description/share/ros_gz_example_description/cmake/ros_gz_example_descriptionConfig-version.cmake
+[1.089s] -- Symlinking: /gobilda_sim/install/ros_gz_example_description/share/ros_gz_example_description/package.xml
+[1.098s] Invoked command in '/gobilda_sim/build/ros_gz_example_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /gobilda_sim/build/ros_gz_example_description

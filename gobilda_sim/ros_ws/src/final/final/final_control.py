@@ -1,0 +1,221 @@
+import math
+import rclpy
+
+from rclpy.node import Node
+from sensor_msgs.msg import LaserScan
+from geometry_msgs.msg import TwistStamped  # not TWIST!!!
+from nav_msgs.msg import OccupancyGrid
+
+
+# docker network ls
+# docker stop sim_test novnc
+# docker rm sim_test novnc
+# docker network rm ros
+# docker network create ros
+# cd to gobilda_sim
+# make novnc
+# make bash NAME=sim_test
+# cd gobilda_sim
+# colcon build --symlink-install
+# source install/setup.bash
+# ros2 launch ros_gz_example_bringup diff_drive.launch.py
+
+# Another terminal:
+# docker exec -it sim_test bash
+# cd gobilda_sim/ros_ws
+# source /opt/ros/humble/setup.bash
+# colcon build --symlink-install
+# source install/setup.bash
+# ros2 run final final
+
+
+class BumpAndGoNode(Node):
+
+    def __init__(self):
+
+        super().__init__('bump_and_go')
+
+        # pubs and subs
+        self.scan_sub = self.create_subscription(LaserScan, '/scan', self.on_scan, 10) # scanning
+        self.cmd_pub = self.create_publisher(TwistStamped, '/gobilda/cmd_vel', 10)  # moving us forward
+
+        #subscribe to map
+        self.map_sub = self.create_subscription(OccupancyGrid, '/occupancy_grid', self.map_callback, 10)
+
+        self.map = None        
+
+        # data storage
+        self.last_scan = None
+        self.last_count = None
+        self.state = 'forward'
+        self.back_start_time = None
+        self.back_time_sec = 1.5
+
+        # turning stuff
+        self.clear_dist = 1.8  # how clear
+        self.turn_speed = 0.5 # turn
+        self.clear_hits_needed = 1 # make sure its clear
+        self.clear_hits = 0
+
+        #timing and settings
+        self.timer = self.create_timer(0.5, self.on_tick)
+        self.get_logger().info('bump_and_go node started')
+
+        #lidar params
+        self.front_deg = 30.0
+        self.front_block_dist = 1.2
+        self.front_min = None
+        self.front_center_rad = -math.radians(30.0) # lidar alignment to account for 30deg yaw
+
+        # rear lidar params
+        self.rear_deg = 30.0
+        self.rear_block_dist = 0.5
+        self.rear_center_rad = self.front_center_rad + math.pi # account for yaw and then 180deg other way
+
+    def on_scan(self, msg: LaserScan):
+
+        self.last_count = len(msg.ranges)
+        self.last_scan = msg
+
+    def sector_min(self, scan, deg_half_width, center_rad=0.0):
+
+        # return min value
+        w = math.radians(deg_half_width)
+        amin, ainc = scan.angle_min, scan.angle_increment
+
+        def idx(angle):
+            return max(0, min(len(scan.ranges)-1, int(round((angle - amin)/ainc))))
+        
+        i0, i1 = idx(center_rad - w), idx(center_rad + w)
+
+        if i1 < i0:
+            i0, i1 = i1, i0
+
+        vals = [r for r in scan.ranges[i0:i1+1] if scan.range_min < r < scan.range_max]
+        return min(vals) if vals else float('inf')
+
+    def map_callback(self, msg: OccupancyGrid):
+        self.map = msg
+        self.get_logger().info(f"Received map: {msg.info.width}x{msg.info.height}")
+
+    def on_tick(self):
+
+       # figure out if we currently have good lidar data
+        have_scan = (
+            (self.last_scan is not None) and
+            (self.last_count is not None) and
+            (self.last_count > 0)
+        )
+
+        # startup / sim just launched / lidar not ready yet 
+        if (not have_scan) and (self.state == 'forward') and (self.back_start_time is None):
+
+            ts = TwistStamped()
+            ts.header.stamp = self.get_clock().now().to_msg()
+            ts.header.frame_id = 'base_link'
+            ts.twist.linear.x = 0.0
+            ts.twist.angular.z = 0.0
+            self.get_logger().info('waiting for /scan (startup)...')
+            self.cmd_pub.publish(ts)
+
+            return
+
+        # lidar failure after we've already been running 
+        if not have_scan:
+            self.state = 'stop'
+
+        # dist ahead
+        if have_scan:
+            self.front_min = self.sector_min(
+                self.last_scan,
+                self.front_deg,
+                self.front_center_rad
+            )
+
+            self.get_logger().info(f'front_min: {self.front_min:.2f} m')
+
+        else:
+            # lidar is failed, pretend infinite clear ahead
+            self.front_min = float('inf')
+
+        ts = TwistStamped()
+        ts.header.stamp = self.get_clock().now().to_msg()
+        ts.header.frame_id = 'base_link'
+
+        if self.state == 'forward':
+            if self.front_min <= self.front_block_dist:
+                ts.twist.linear.x = 0.0 
+                ts.twist.angular.z = 0.0
+                self.state = 'back'
+                self.back_start_time = self.get_clock().now()
+                self.get_logger().info(f'Blocked: front_min={self.front_min:.2f} m -> STOP')
+
+            else:
+
+                ts.twist.linear.x = 0.75 # forward 0.75m/s
+                ts.twist.angular.z = 0.0
+                self.get_logger().info('moving forward')
+
+        elif self.state == 'back':
+            elapsed = (self.get_clock().now() - self.back_start_time).nanoseconds / 1e9
+            if have_scan: 
+                rear_min = self.sector_min(self.last_scan, self.rear_deg, self.rear_center_rad)
+                self.get_logger().info(f'rear_min: {rear_min:.2f} m')
+            else:
+                rear_min = float('inf')
+            if elapsed >= self.back_time_sec or (rear_min <= self.rear_block_dist):
+                self.state = 'turn'
+                self.clear_hits = 0
+                ts.twist.linear.x = 0.0
+                ts.twist.angular.z = 0.0
+
+                if rear_min <= self.rear_block_dist:
+                    self.get_logger().info('back blocked, turn')
+                else:
+                    self.get_logger().info('done backing, now turn')
+                self.get_logger().info('turning')
+
+            else:
+                ts.twist.linear.x = -0.35 # reverse speed
+                ts.twist.angular.z = 0.0
+                self.get_logger().info(f'backing up ({elapsed:.2f}s)')
+
+        elif self.state == 'turn':
+            if self.front_min >= self.clear_dist:
+                self.clear_hits += 1
+            else:
+                self.clear_hits = 0
+            if self.clear_hits >= self.clear_hits_needed:
+                self.state = 'forward'
+                self.get_logger().info('moving forward')
+            else:
+                ts.twist.linear.x = 0.0
+                ts.twist.angular.z = self.turn_speed
+                self.get_logger().info(f'turning')
+        elif self.state == 'stop':
+            ts.twist.linear.x = 0.0
+            ts.twist.angular.z = 0.0
+            self.get_logger().info('STOP state')
+
+        self.cmd_pub.publish(ts)
+
+
+
+def main():
+
+    rclpy.init()
+
+    node = BumpAndGoNode()
+
+    try:
+
+        rclpy.spin(node)
+
+    finally:
+
+        node.destroy_node()
+
+        rclpy.shutdown()
+
+
+

@@ -1,0 +1,24 @@
+running develop
+/usr/lib/python3/dist-packages/setuptools/command/easy_install.py:158: EasyInstallDeprecationWarning: easy_install command is deprecated. Use build and pip and other standards-based tools.
+  warnings.warn(
+running egg_info
+creating final.egg-info
+writing final.egg-info/PKG-INFO
+writing dependency_links to final.egg-info/dependency_links.txt
+writing entry points to final.egg-info/entry_points.txt
+writing requirements to final.egg-info/requires.txt
+writing top-level names to final.egg-info/top_level.txt
+writing manifest file 'final.egg-info/SOURCES.txt'
+reading manifest file 'final.egg-info/SOURCES.txt'
+writing manifest file 'final.egg-info/SOURCES.txt'
+running build_ext
+Creating /gobilda_sim/ros_ws/install/final/lib/python3.10/site-packages/final.egg-link (link to .)
+Installing final script to /gobilda_sim/ros_ws/install/final/lib/final
+
+Installed /gobilda_sim/ros_ws/build/final
+running symlink_data
+creating /gobilda_sim/ros_ws/install/final/share/ament_index
+creating /gobilda_sim/ros_ws/install/final/share/ament_index/resource_index
+creating /gobilda_sim/ros_ws/install/final/share/ament_index/resource_index/packages
+symbolically linking /gobilda_sim/ros_ws/build/final/resource/final -> /gobilda_sim/ros_ws/install/final/share/ament_index/resource_index/packages
+symbolically linking /gobilda_sim/ros_ws/build/final/package.xml -> /gobilda_sim/ros_ws/install/final/share/final

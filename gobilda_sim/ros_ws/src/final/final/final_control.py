@@ -1,5 +1,6 @@
 import math
 import rclpy
+import numpy as np
 
 from rclpy.node import Node
 from sensor_msgs.msg import LaserScan
@@ -26,7 +27,7 @@ from nav_msgs.msg import OccupancyGrid
 # source /opt/ros/humble/setup.bash
 # colcon build --symlink-install
 # source install/setup.bash
-# ros2 run final final
+# ros2 run final control
 
 
 class BumpAndGoNode(Node):
@@ -72,10 +73,30 @@ class BumpAndGoNode(Node):
         self.rear_block_dist = 0.5
         self.rear_center_rad = self.front_center_rad + math.pi # account for yaw and then 180deg other way
 
+        #Initialize new array
+        self.grid_2d = np.full((300, 300), -1, dtype=np.int8)
+
     def on_scan(self, msg: LaserScan):
 
         self.last_count = len(msg.ranges)
         self.last_scan = msg
+
+    def area_has_100(self, x_initial, y_initial, x_final, y_final):
+        # Keep coordinates in-bounds like your fill_area()
+        x_initial = np.clip(x_initial, 0, 299)
+        y_initial = np.clip(y_initial, 0, 299)
+        x_final = np.clip(x_final, 0, 299)
+        y_final = np.clip(y_final, 0, 299)
+
+        # Ensure correct ordering
+        x_start, x_end = sorted([x_initial, x_final])
+        y_start, y_end = sorted([y_initial, y_final])
+
+        # Extract region
+        region = self.grid_2d[y_start:y_end+1, x_start:x_end+1]
+
+        # Return True if ANY cell equals 100
+        return np.any(region == 100)
 
     def sector_min(self, scan, deg_half_width, center_rad=0.0):
 
@@ -95,8 +116,11 @@ class BumpAndGoNode(Node):
         return min(vals) if vals else float('inf')
 
     def map_callback(self, msg: OccupancyGrid):
-        self.map = msg
-        self.get_logger().info(f"Received map: {msg.info.width}x{msg.info.height}")
+        width = msg.info.width      # number of columns
+        height = msg.info.height    # number of rows
+
+        # Convert to NumPy and reshape back to 2D
+        self.grid_2d = np.array(msg.data).reshape(height, width)
 
     def on_tick(self):
 
@@ -143,10 +167,11 @@ class BumpAndGoNode(Node):
         ts.header.frame_id = 'base_link'
 
         if self.state == 'forward':
-            if self.front_min <= self.front_block_dist:
+            
+            if self.area_has_100(210, 135, 230, 165):
                 ts.twist.linear.x = 0.0 
                 ts.twist.angular.z = 0.0
-                self.state = 'back'
+                self.state = 'turn'
                 self.back_start_time = self.get_clock().now()
                 self.get_logger().info(f'Blocked: front_min={self.front_min:.2f} m -> STOP')
 
@@ -181,11 +206,7 @@ class BumpAndGoNode(Node):
                 self.get_logger().info(f'backing up ({elapsed:.2f}s)')
 
         elif self.state == 'turn':
-            if self.front_min >= self.clear_dist:
-                self.clear_hits += 1
-            else:
-                self.clear_hits = 0
-            if self.clear_hits >= self.clear_hits_needed:
+            if not self.area_has_100(210, 135, 230, 165):
                 self.state = 'forward'
                 self.get_logger().info('moving forward')
             else:

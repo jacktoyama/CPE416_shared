@@ -1,6 +1,7 @@
 /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/lib/ros_gz_example_gazebo/libBasicSystem.so
 /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/lib/ros_gz_example_gazebo/libFullSystem.so
 /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/worlds/diff_drive.sdf
+/gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/worlds/diff_drive.sdf:Zone.Identifier
 /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/environment/ros_gz_example_gazebo.dsv
 /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/environment/ros_gz_example_gazebo.sh
 /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ament_index/resource_index/package_run_dependencies/ros_gz_example_gazebo

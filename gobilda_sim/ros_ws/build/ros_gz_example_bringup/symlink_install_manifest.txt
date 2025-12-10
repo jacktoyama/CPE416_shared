@@ -1,6 +1,9 @@
 /gobilda_sim/ros_ws/install/ros_gz_example_bringup/share/ros_gz_example_bringup/launch/diff_drive.launch.py
+/gobilda_sim/ros_ws/install/ros_gz_example_bringup/share/ros_gz_example_bringup/launch/diff_drive.launch.py:Zone.Identifier
 /gobilda_sim/ros_ws/install/ros_gz_example_bringup/share/ros_gz_example_bringup/config/diff_drive.rviz
+/gobilda_sim/ros_ws/install/ros_gz_example_bringup/share/ros_gz_example_bringup/config/diff_drive.rviz:Zone.Identifier
 /gobilda_sim/ros_ws/install/ros_gz_example_bringup/share/ros_gz_example_bringup/config/ros_gz_example_bridge.yaml
+/gobilda_sim/ros_ws/install/ros_gz_example_bringup/share/ros_gz_example_bringup/config/ros_gz_example_bridge.yaml:Zone.Identifier
 /gobilda_sim/ros_ws/install/ros_gz_example_bringup/share/ament_index/resource_index/package_run_dependencies/ros_gz_example_bringup
 /gobilda_sim/ros_ws/install/ros_gz_example_bringup/share/ament_index/resource_index/parent_prefix_path/ros_gz_example_bringup
 /gobilda_sim/ros_ws/install/ros_gz_example_bringup/share/ros_gz_example_bringup/environment/ament_prefix_path.sh

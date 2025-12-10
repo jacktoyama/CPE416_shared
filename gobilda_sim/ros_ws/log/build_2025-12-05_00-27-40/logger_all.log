@@ -1,0 +1,332 @@
+[0.412s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install']
+[0.413s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=16, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7b100c0e49a0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7b100c1e51b0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7b100c1e51b0>>, mixin_verb=('build',))
+[2.949s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[2.951s] INFO:colcon.colcon_metadata.package_discovery.colcon_meta:Using configuration from '/root/.colcon/metadata/default/Gazebo.meta'
+[2.953s] INFO:colcon.colcon_metadata.package_discovery.colcon_meta:Using configuration from '/root/.colcon/metadata/default/fastrtps.meta'
+[2.953s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[2.953s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[2.953s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[2.953s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[2.953s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[2.953s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/gobilda_sim/ros_ws'
+[2.954s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[2.954s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[2.954s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[2.954s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[2.954s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[2.954s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[2.954s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[2.955s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[2.955s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[3.006s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[3.007s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[3.008s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[3.008s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[3.009s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[3.017s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[3.017s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[3.017s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[3.018s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[3.018s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[3.019s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[3.019s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[3.019s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[3.019s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[3.020s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[3.020s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[3.020s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[3.020s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[3.020s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[3.020s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[3.020s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[3.020s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[3.021s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[3.021s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[3.021s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[3.021s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[3.021s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[3.021s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[3.021s] Level 1:colcon.colcon_core.package_identification:_identify(src/final) by extensions ['ignore', 'ignore_ament_install']
+[3.022s] Level 1:colcon.colcon_core.package_identification:_identify(src/final) by extension 'ignore'
+[3.022s] Level 1:colcon.colcon_core.package_identification:_identify(src/final) by extension 'ignore_ament_install'
+[3.022s] Level 1:colcon.colcon_core.package_identification:_identify(src/final) by extensions ['colcon_pkg']
+[3.022s] Level 1:colcon.colcon_core.package_identification:_identify(src/final) by extension 'colcon_pkg'
+[3.022s] Level 1:colcon.colcon_core.package_identification:_identify(src/final) by extensions ['colcon_meta']
+[3.022s] Level 1:colcon.colcon_core.package_identification:_identify(src/final) by extension 'colcon_meta'
+[3.022s] Level 1:colcon.colcon_core.package_identification:_identify(src/final) by extensions ['ros']
+[3.022s] Level 1:colcon.colcon_core.package_identification:_identify(src/final) by extension 'ros'
+[3.030s] DEBUG:colcon.colcon_core.package_identification:Package 'src/final' with type 'ros.ament_python' and name 'final'
+[3.030s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_gz_project) by extensions ['ignore', 'ignore_ament_install']
+[3.032s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_gz_project) by extension 'ignore'
+[3.033s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_gz_project) by extension 'ignore_ament_install'
+[3.033s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_gz_project) by extensions ['colcon_pkg']
+[3.034s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_gz_project) by extension 'colcon_pkg'
+[3.035s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_gz_project) by extensions ['colcon_meta']
+[3.035s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_gz_project) by extension 'colcon_meta'
+[3.036s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_gz_project) by extensions ['ros']
+[3.036s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_gz_project) by extension 'ros'
+[3.036s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_gz_project) by extensions ['cmake', 'python']
+[3.036s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_gz_project) by extension 'cmake'
+[3.036s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_gz_project) by extension 'python'
+[3.036s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_gz_project) by extensions ['python_setup_py']
+[3.036s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_gz_project) by extension 'python_setup_py'
+[3.037s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_gz_project/ros_gz_example_bringup) by extensions ['ignore', 'ignore_ament_install']
+[3.037s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_gz_project/ros_gz_example_bringup) by extension 'ignore'
+[3.037s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_gz_project/ros_gz_example_bringup) by extension 'ignore_ament_install'
+[3.037s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_gz_project/ros_gz_example_bringup) by extensions ['colcon_pkg']
+[3.037s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_gz_project/ros_gz_example_bringup) by extension 'colcon_pkg'
+[3.037s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_gz_project/ros_gz_example_bringup) by extensions ['colcon_meta']
+[3.037s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_gz_project/ros_gz_example_bringup) by extension 'colcon_meta'
+[3.038s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_gz_project/ros_gz_example_bringup) by extensions ['ros']
+[3.038s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_gz_project/ros_gz_example_bringup) by extension 'ros'
+[3.040s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ros_gz_project/ros_gz_example_bringup' with type 'ros.ament_cmake' and name 'ros_gz_example_bringup'
+[3.040s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_gz_project/ros_gz_example_description) by extensions ['ignore', 'ignore_ament_install']
+[3.041s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_gz_project/ros_gz_example_description) by extension 'ignore'
+[3.041s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_gz_project/ros_gz_example_description) by extension 'ignore_ament_install'
+[3.041s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_gz_project/ros_gz_example_description) by extensions ['colcon_pkg']
+[3.041s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_gz_project/ros_gz_example_description) by extension 'colcon_pkg'
+[3.041s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_gz_project/ros_gz_example_description) by extensions ['colcon_meta']
+[3.042s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_gz_project/ros_gz_example_description) by extension 'colcon_meta'
+[3.042s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_gz_project/ros_gz_example_description) by extensions ['ros']
+[3.042s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_gz_project/ros_gz_example_description) by extension 'ros'
+[3.043s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ros_gz_project/ros_gz_example_description' with type 'ros.ament_cmake' and name 'ros_gz_example_description'
+[3.043s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_gz_project/ros_gz_example_gazebo) by extensions ['ignore', 'ignore_ament_install']
+[3.045s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_gz_project/ros_gz_example_gazebo) by extension 'ignore'
+[3.045s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_gz_project/ros_gz_example_gazebo) by extension 'ignore_ament_install'
+[3.045s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_gz_project/ros_gz_example_gazebo) by extensions ['colcon_pkg']
+[3.046s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_gz_project/ros_gz_example_gazebo) by extension 'colcon_pkg'
+[3.047s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_gz_project/ros_gz_example_gazebo) by extensions ['colcon_meta']
+[3.047s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_gz_project/ros_gz_example_gazebo) by extension 'colcon_meta'
+[3.047s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_gz_project/ros_gz_example_gazebo) by extensions ['ros']
+[3.047s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_gz_project/ros_gz_example_gazebo) by extension 'ros'
+[3.050s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ros_gz_project/ros_gz_example_gazebo' with type 'ros.ament_cmake' and name 'ros_gz_example_gazebo'
+[3.051s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[3.052s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[3.052s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[3.052s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[3.052s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[3.135s] Level 5:colcon.colcon_core.verb:set package 'final' build argument 'cmake_args' from command line to 'None'
+[3.135s] Level 5:colcon.colcon_core.verb:set package 'final' build argument 'cmake_target' from command line to 'None'
+[3.136s] Level 5:colcon.colcon_core.verb:set package 'final' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[3.136s] Level 5:colcon.colcon_core.verb:set package 'final' build argument 'cmake_clean_cache' from command line to 'False'
+[3.136s] Level 5:colcon.colcon_core.verb:set package 'final' build argument 'cmake_clean_first' from command line to 'False'
+[3.136s] Level 5:colcon.colcon_core.verb:set package 'final' build argument 'cmake_force_configure' from command line to 'False'
+[3.136s] Level 5:colcon.colcon_core.verb:set package 'final' build argument 'ament_cmake_args' from command line to 'None'
+[3.136s] Level 5:colcon.colcon_core.verb:set package 'final' build argument 'catkin_cmake_args' from command line to 'None'
+[3.136s] Level 5:colcon.colcon_core.verb:set package 'final' build argument 'catkin_skip_building_tests' from command line to 'False'
+[3.136s] DEBUG:colcon.colcon_core.verb:Building package 'final' with the following arguments: {'ament_cmake_args': None, 'build_base': '/gobilda_sim/ros_ws/build/final', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/gobilda_sim/ros_ws/install/final', 'merge_install': False, 'path': '/gobilda_sim/ros_ws/src/final', 'symlink_install': True, 'test_result_base': None}
+[3.137s] Level 5:colcon.colcon_core.verb:set package 'ros_gz_example_description' build argument 'cmake_args' from command line to 'None'
+[3.137s] Level 5:colcon.colcon_core.verb:set package 'ros_gz_example_description' build argument 'cmake_target' from command line to 'None'
+[3.137s] Level 5:colcon.colcon_core.verb:set package 'ros_gz_example_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[3.137s] Level 5:colcon.colcon_core.verb:set package 'ros_gz_example_description' build argument 'cmake_clean_cache' from command line to 'False'
+[3.138s] Level 5:colcon.colcon_core.verb:set package 'ros_gz_example_description' build argument 'cmake_clean_first' from command line to 'False'
+[3.138s] Level 5:colcon.colcon_core.verb:set package 'ros_gz_example_description' build argument 'cmake_force_configure' from command line to 'False'
+[3.140s] Level 5:colcon.colcon_core.verb:set package 'ros_gz_example_description' build argument 'ament_cmake_args' from command line to 'None'
+[3.141s] Level 5:colcon.colcon_core.verb:set package 'ros_gz_example_description' build argument 'catkin_cmake_args' from command line to 'None'
+[3.141s] Level 5:colcon.colcon_core.verb:set package 'ros_gz_example_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[3.141s] DEBUG:colcon.colcon_core.verb:Building package 'ros_gz_example_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/gobilda_sim/ros_ws/build/ros_gz_example_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/gobilda_sim/ros_ws/install/ros_gz_example_description', 'merge_install': False, 'path': '/gobilda_sim/ros_ws/src/ros_gz_project/ros_gz_example_description', 'symlink_install': True, 'test_result_base': None}
+[3.142s] Level 5:colcon.colcon_core.verb:set package 'ros_gz_example_gazebo' build argument 'cmake_args' from command line to 'None'
+[3.142s] Level 5:colcon.colcon_core.verb:set package 'ros_gz_example_gazebo' build argument 'cmake_target' from command line to 'None'
+[3.143s] Level 5:colcon.colcon_core.verb:set package 'ros_gz_example_gazebo' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[3.143s] Level 5:colcon.colcon_core.verb:set package 'ros_gz_example_gazebo' build argument 'cmake_clean_cache' from command line to 'False'
+[3.143s] Level 5:colcon.colcon_core.verb:set package 'ros_gz_example_gazebo' build argument 'cmake_clean_first' from command line to 'False'
+[3.143s] Level 5:colcon.colcon_core.verb:set package 'ros_gz_example_gazebo' build argument 'cmake_force_configure' from command line to 'False'
+[3.143s] Level 5:colcon.colcon_core.verb:set package 'ros_gz_example_gazebo' build argument 'ament_cmake_args' from command line to 'None'
+[3.143s] Level 5:colcon.colcon_core.verb:set package 'ros_gz_example_gazebo' build argument 'catkin_cmake_args' from command line to 'None'
+[3.144s] Level 5:colcon.colcon_core.verb:set package 'ros_gz_example_gazebo' build argument 'catkin_skip_building_tests' from command line to 'False'
+[3.144s] DEBUG:colcon.colcon_core.verb:Building package 'ros_gz_example_gazebo' with the following arguments: {'ament_cmake_args': None, 'build_base': '/gobilda_sim/ros_ws/build/ros_gz_example_gazebo', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/gobilda_sim/ros_ws/install/ros_gz_example_gazebo', 'merge_install': False, 'path': '/gobilda_sim/ros_ws/src/ros_gz_project/ros_gz_example_gazebo', 'symlink_install': True, 'test_result_base': None}
+[3.145s] Level 5:colcon.colcon_core.verb:set package 'ros_gz_example_bringup' build argument 'cmake_args' from command line to 'None'
+[3.145s] Level 5:colcon.colcon_core.verb:set package 'ros_gz_example_bringup' build argument 'cmake_target' from command line to 'None'
+[3.145s] Level 5:colcon.colcon_core.verb:set package 'ros_gz_example_bringup' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[3.145s] Level 5:colcon.colcon_core.verb:set package 'ros_gz_example_bringup' build argument 'cmake_clean_cache' from command line to 'False'
+[3.145s] Level 5:colcon.colcon_core.verb:set package 'ros_gz_example_bringup' build argument 'cmake_clean_first' from command line to 'False'
+[3.145s] Level 5:colcon.colcon_core.verb:set package 'ros_gz_example_bringup' build argument 'cmake_force_configure' from command line to 'False'
+[3.145s] Level 5:colcon.colcon_core.verb:set package 'ros_gz_example_bringup' build argument 'ament_cmake_args' from command line to 'None'
+[3.146s] Level 5:colcon.colcon_core.verb:set package 'ros_gz_example_bringup' build argument 'catkin_cmake_args' from command line to 'None'
+[3.146s] Level 5:colcon.colcon_core.verb:set package 'ros_gz_example_bringup' build argument 'catkin_skip_building_tests' from command line to 'False'
+[3.146s] DEBUG:colcon.colcon_core.verb:Building package 'ros_gz_example_bringup' with the following arguments: {'ament_cmake_args': None, 'build_base': '/gobilda_sim/ros_ws/build/ros_gz_example_bringup', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/gobilda_sim/ros_ws/install/ros_gz_example_bringup', 'merge_install': False, 'path': '/gobilda_sim/ros_ws/src/ros_gz_project/ros_gz_example_bringup', 'symlink_install': True, 'test_result_base': None}
+[3.146s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[3.150s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[3.152s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/gobilda_sim/ros_ws/src/ros_gz_project/ros_gz_example_description' with build type 'ament_cmake'
+[3.152s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/gobilda_sim/ros_ws/src/ros_gz_project/ros_gz_example_description'
+[3.163s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[3.164s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.165s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.193s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/gobilda_sim/ros_ws/src/final' with build type 'ament_python'
+[3.194s] Level 1:colcon.colcon_core.shell:create_environment_hook('final', 'ament_prefix_path')
+[3.195s] INFO:colcon.colcon_core.shell:Creating environment hook '/gobilda_sim/ros_ws/install/final/share/final/hook/ament_prefix_path.ps1'
+[3.201s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/gobilda_sim/ros_ws/install/final/share/final/hook/ament_prefix_path.dsv'
+[3.204s] INFO:colcon.colcon_core.shell:Creating environment hook '/gobilda_sim/ros_ws/install/final/share/final/hook/ament_prefix_path.sh'
+[3.208s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.209s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.285s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/gobilda_sim/ros_ws/build/ros_gz_example_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /gobilda_sim/ros_ws/build/ros_gz_example_description -- -j16 -l16
+[4.325s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/gobilda_sim/ros_ws/src/final'
+[4.326s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[4.326s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[4.352s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/gobilda_sim/ros_ws/build/ros_gz_example_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /gobilda_sim/ros_ws/build/ros_gz_example_description -- -j16 -l16
+[4.508s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/gobilda_sim/ros_ws/build/ros_gz_example_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /gobilda_sim/ros_ws/build/ros_gz_example_description
+[5.310s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ros_gz_example_description)
+[5.316s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/gobilda_sim/ros_ws/build/ros_gz_example_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /gobilda_sim/ros_ws/build/ros_gz_example_description
+[5.322s] Level 1:colcon.colcon_core.environment:checking '/gobilda_sim/ros_ws/install/ros_gz_example_description' for CMake module files
+[5.323s] Level 1:colcon.colcon_core.environment:checking '/gobilda_sim/ros_ws/install/ros_gz_example_description' for CMake config files
+[5.324s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros_gz_example_description', 'cmake_prefix_path')
+[5.324s] INFO:colcon.colcon_core.shell:Creating environment hook '/gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/hook/cmake_prefix_path.ps1'
+[5.327s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/hook/cmake_prefix_path.dsv'
+[5.330s] INFO:colcon.colcon_core.shell:Creating environment hook '/gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/hook/cmake_prefix_path.sh'
+[5.334s] Level 1:colcon.colcon_core.environment:checking '/gobilda_sim/ros_ws/install/ros_gz_example_description/bin'
+[5.334s] Level 1:colcon.colcon_core.environment:checking '/gobilda_sim/ros_ws/install/ros_gz_example_description/lib/pkgconfig/ros_gz_example_description.pc'
+[5.335s] Level 1:colcon.colcon_core.environment:checking '/gobilda_sim/ros_ws/install/ros_gz_example_description/lib/python3.10/site-packages'
+[5.336s] Level 1:colcon.colcon_core.environment:checking '/gobilda_sim/ros_ws/install/ros_gz_example_description/bin'
+[5.338s] INFO:colcon.colcon_core.shell:Creating package script '/gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/package.ps1'
+[5.341s] INFO:colcon.colcon_core.shell:Creating package descriptor '/gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/package.dsv'
+[5.344s] INFO:colcon.colcon_core.shell:Creating package script '/gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/package.sh'
+[5.348s] INFO:colcon.colcon_core.shell:Creating package script '/gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/package.bash'
+[5.351s] INFO:colcon.colcon_core.shell:Creating package script '/gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/package.zsh'
+[5.354s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/gobilda_sim/ros_ws/install/ros_gz_example_description/share/colcon-core/packages/ros_gz_example_description)
+[5.478s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ros_gz_example_description)
+[5.479s] Level 1:colcon.colcon_core.environment:checking '/gobilda_sim/ros_ws/install/ros_gz_example_description' for CMake module files
+[5.481s] Level 1:colcon.colcon_core.environment:checking '/gobilda_sim/ros_ws/install/ros_gz_example_description' for CMake config files
+[5.481s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros_gz_example_description', 'cmake_prefix_path')
+[5.482s] INFO:colcon.colcon_core.shell:Creating environment hook '/gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/hook/cmake_prefix_path.ps1'
+[5.483s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/hook/cmake_prefix_path.dsv'
+[5.484s] INFO:colcon.colcon_core.shell:Creating environment hook '/gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/hook/cmake_prefix_path.sh'
+[5.486s] Level 1:colcon.colcon_core.environment:checking '/gobilda_sim/ros_ws/install/ros_gz_example_description/bin'
+[5.486s] Level 1:colcon.colcon_core.environment:checking '/gobilda_sim/ros_ws/install/ros_gz_example_description/lib/pkgconfig/ros_gz_example_description.pc'
+[5.488s] Level 1:colcon.colcon_core.environment:checking '/gobilda_sim/ros_ws/install/ros_gz_example_description/lib/python3.10/site-packages'
+[5.489s] Level 1:colcon.colcon_core.environment:checking '/gobilda_sim/ros_ws/install/ros_gz_example_description/bin'
+[5.489s] INFO:colcon.colcon_core.shell:Creating package script '/gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/package.ps1'
+[5.493s] INFO:colcon.colcon_core.shell:Creating package descriptor '/gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/package.dsv'
+[5.494s] INFO:colcon.colcon_core.shell:Creating package script '/gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/package.sh'
+[5.496s] INFO:colcon.colcon_core.shell:Creating package script '/gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/package.bash'
+[5.497s] INFO:colcon.colcon_core.shell:Creating package script '/gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/package.zsh'
+[5.499s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/gobilda_sim/ros_ws/install/ros_gz_example_description/share/colcon-core/packages/ros_gz_example_description)
+[5.500s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/gobilda_sim/ros_ws/src/ros_gz_project/ros_gz_example_gazebo' with build type 'ament_cmake'
+[5.501s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/gobilda_sim/ros_ws/src/ros_gz_project/ros_gz_example_gazebo'
+[5.502s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[5.502s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[5.544s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/gobilda_sim/ros_ws/build/ros_gz_example_gazebo': AMENT_PREFIX_PATH=/gobilda_sim/ros_ws/install/ros_gz_example_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/gobilda_sim/ros_ws/install/ros_gz_example_description:/opt/ros/humble IGN_GAZEBO_RESOURCE_PATH=/gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/models /usr/bin/cmake --build /gobilda_sim/ros_ws/build/ros_gz_example_gazebo -- -j16 -l16
+[5.610s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/gobilda_sim/ros_ws/build/final': PYTHONPATH=/gobilda_sim/ros_ws/build/final/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/gobilda_sim/ros_ws/install/final/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --editable --build-directory /gobilda_sim/ros_ws/build/final/build --no-deps symlink_data
+[5.765s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/gobilda_sim/ros_ws/build/ros_gz_example_gazebo' returned '0': AMENT_PREFIX_PATH=/gobilda_sim/ros_ws/install/ros_gz_example_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/gobilda_sim/ros_ws/install/ros_gz_example_description:/opt/ros/humble IGN_GAZEBO_RESOURCE_PATH=/gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/models /usr/bin/cmake --build /gobilda_sim/ros_ws/build/ros_gz_example_gazebo -- -j16 -l16
+[5.917s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/gobilda_sim/ros_ws/build/ros_gz_example_gazebo': AMENT_PREFIX_PATH=/gobilda_sim/ros_ws/install/ros_gz_example_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/gobilda_sim/ros_ws/install/ros_gz_example_description:/opt/ros/humble IGN_GAZEBO_RESOURCE_PATH=/gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/models /usr/bin/cmake --install /gobilda_sim/ros_ws/build/ros_gz_example_gazebo
+[6.601s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ros_gz_example_gazebo)
+[6.602s] Level 1:colcon.colcon_core.environment:checking '/gobilda_sim/ros_ws/install/ros_gz_example_gazebo' for CMake module files
+[6.608s] Level 1:colcon.colcon_core.environment:checking '/gobilda_sim/ros_ws/install/ros_gz_example_gazebo' for CMake config files
+[6.610s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros_gz_example_gazebo', 'cmake_prefix_path')
+[6.612s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/gobilda_sim/ros_ws/build/ros_gz_example_gazebo' returned '0': AMENT_PREFIX_PATH=/gobilda_sim/ros_ws/install/ros_gz_example_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/gobilda_sim/ros_ws/install/ros_gz_example_description:/opt/ros/humble IGN_GAZEBO_RESOURCE_PATH=/gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/models /usr/bin/cmake --install /gobilda_sim/ros_ws/build/ros_gz_example_gazebo
+[6.614s] INFO:colcon.colcon_core.shell:Creating environment hook '/gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/hook/cmake_prefix_path.ps1'
+[6.622s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/hook/cmake_prefix_path.dsv'
+[6.624s] INFO:colcon.colcon_core.shell:Creating environment hook '/gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/hook/cmake_prefix_path.sh'
+[6.626s] Level 1:colcon.colcon_core.environment:checking '/gobilda_sim/ros_ws/install/ros_gz_example_gazebo/lib'
+[6.627s] Level 1:colcon.colcon_core.environment:checking '/gobilda_sim/ros_ws/install/ros_gz_example_gazebo/bin'
+[6.627s] Level 1:colcon.colcon_core.environment:checking '/gobilda_sim/ros_ws/install/ros_gz_example_gazebo/lib/pkgconfig/ros_gz_example_gazebo.pc'
+[6.629s] Level 1:colcon.colcon_core.environment:checking '/gobilda_sim/ros_ws/install/ros_gz_example_gazebo/lib/python3.10/site-packages'
+[6.629s] Level 1:colcon.colcon_core.environment:checking '/gobilda_sim/ros_ws/install/ros_gz_example_gazebo/bin'
+[6.631s] INFO:colcon.colcon_core.shell:Creating package script '/gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/package.ps1'
+[6.636s] INFO:colcon.colcon_core.shell:Creating package descriptor '/gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/package.dsv'
+[6.637s] INFO:colcon.colcon_core.shell:Creating package script '/gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/package.sh'
+[6.639s] INFO:colcon.colcon_core.shell:Creating package script '/gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/package.bash'
+[6.641s] INFO:colcon.colcon_core.shell:Creating package script '/gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/package.zsh'
+[6.642s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/colcon-core/packages/ros_gz_example_gazebo)
+[6.756s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ros_gz_example_gazebo)
+[6.757s] Level 1:colcon.colcon_core.environment:checking '/gobilda_sim/ros_ws/install/ros_gz_example_gazebo' for CMake module files
+[6.758s] Level 1:colcon.colcon_core.environment:checking '/gobilda_sim/ros_ws/install/ros_gz_example_gazebo' for CMake config files
+[6.759s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros_gz_example_gazebo', 'cmake_prefix_path')
+[6.760s] INFO:colcon.colcon_core.shell:Creating environment hook '/gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/hook/cmake_prefix_path.ps1'
+[6.763s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/hook/cmake_prefix_path.dsv'
+[6.767s] INFO:colcon.colcon_core.shell:Creating environment hook '/gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/hook/cmake_prefix_path.sh'
+[6.770s] Level 1:colcon.colcon_core.environment:checking '/gobilda_sim/ros_ws/install/ros_gz_example_gazebo/lib'
+[6.771s] Level 1:colcon.colcon_core.environment:checking '/gobilda_sim/ros_ws/install/ros_gz_example_gazebo/bin'
+[6.771s] Level 1:colcon.colcon_core.environment:checking '/gobilda_sim/ros_ws/install/ros_gz_example_gazebo/lib/pkgconfig/ros_gz_example_gazebo.pc'
+[6.772s] Level 1:colcon.colcon_core.environment:checking '/gobilda_sim/ros_ws/install/ros_gz_example_gazebo/lib/python3.10/site-packages'
+[6.773s] Level 1:colcon.colcon_core.environment:checking '/gobilda_sim/ros_ws/install/ros_gz_example_gazebo/bin'
+[6.774s] INFO:colcon.colcon_core.shell:Creating package script '/gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/package.ps1'
+[6.777s] INFO:colcon.colcon_core.shell:Creating package descriptor '/gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/package.dsv'
+[6.780s] INFO:colcon.colcon_core.shell:Creating package script '/gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/package.sh'
+[6.782s] INFO:colcon.colcon_core.shell:Creating package script '/gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/package.bash'
+[6.784s] INFO:colcon.colcon_core.shell:Creating package script '/gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/package.zsh'
+[6.786s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/colcon-core/packages/ros_gz_example_gazebo)
+[6.786s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/gobilda_sim/ros_ws/src/ros_gz_project/ros_gz_example_bringup' with build type 'ament_cmake'
+[6.787s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/gobilda_sim/ros_ws/src/ros_gz_project/ros_gz_example_bringup'
+[6.788s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[6.788s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[6.832s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/gobilda_sim/ros_ws/build/ros_gz_example_bringup': AMENT_PREFIX_PATH=/gobilda_sim/ros_ws/install/ros_gz_example_gazebo:/gobilda_sim/ros_ws/install/ros_gz_example_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/gobilda_sim/ros_ws/install/ros_gz_example_gazebo:/gobilda_sim/ros_ws/install/ros_gz_example_description:/opt/ros/humble IGN_GAZEBO_PLUGIN_PATH=/gobilda_sim/ros_ws/install/ros_gz_example_gazebo/lib/ros_gz_example_gazebo IGN_GAZEBO_RESOURCE_PATH=/gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/worlds:/gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/models /usr/bin/cmake --build /gobilda_sim/ros_ws/build/ros_gz_example_bringup -- -j16 -l16
+[6.959s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/gobilda_sim/ros_ws/build/ros_gz_example_bringup' returned '0': AMENT_PREFIX_PATH=/gobilda_sim/ros_ws/install/ros_gz_example_gazebo:/gobilda_sim/ros_ws/install/ros_gz_example_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/gobilda_sim/ros_ws/install/ros_gz_example_gazebo:/gobilda_sim/ros_ws/install/ros_gz_example_description:/opt/ros/humble IGN_GAZEBO_PLUGIN_PATH=/gobilda_sim/ros_ws/install/ros_gz_example_gazebo/lib/ros_gz_example_gazebo IGN_GAZEBO_RESOURCE_PATH=/gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/worlds:/gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/models /usr/bin/cmake --build /gobilda_sim/ros_ws/build/ros_gz_example_bringup -- -j16 -l16
+[6.977s] Level 1:colcon.colcon_core.shell:create_environment_hook('final', 'pythonpath_develop')
+[6.978s] INFO:colcon.colcon_core.shell:Creating environment hook '/gobilda_sim/ros_ws/build/final/share/final/hook/pythonpath_develop.ps1'
+[6.979s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/gobilda_sim/ros_ws/build/final' returned '0': PYTHONPATH=/gobilda_sim/ros_ws/build/final/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/gobilda_sim/ros_ws/install/final/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --editable --build-directory /gobilda_sim/ros_ws/build/final/build --no-deps symlink_data
+[6.982s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/gobilda_sim/ros_ws/build/final/share/final/hook/pythonpath_develop.dsv'
+[6.983s] INFO:colcon.colcon_core.shell:Creating environment hook '/gobilda_sim/ros_ws/build/final/share/final/hook/pythonpath_develop.sh'
+[6.986s] Level 1:colcon.colcon_core.environment:checking '/gobilda_sim/ros_ws/install/final' for CMake module files
+[6.987s] Level 1:colcon.colcon_core.environment:checking '/gobilda_sim/ros_ws/install/final' for CMake config files
+[6.990s] Level 1:colcon.colcon_core.environment:checking '/gobilda_sim/ros_ws/install/final/lib'
+[6.990s] Level 1:colcon.colcon_core.environment:checking '/gobilda_sim/ros_ws/install/final/bin'
+[6.990s] Level 1:colcon.colcon_core.environment:checking '/gobilda_sim/ros_ws/install/final/lib/pkgconfig/final.pc'
+[6.991s] Level 1:colcon.colcon_core.environment:checking '/gobilda_sim/ros_ws/install/final/lib/python3.10/site-packages'
+[6.991s] Level 1:colcon.colcon_core.shell:create_environment_hook('final', 'pythonpath')
+[6.992s] INFO:colcon.colcon_core.shell:Creating environment hook '/gobilda_sim/ros_ws/install/final/share/final/hook/pythonpath.ps1'
+[6.994s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/gobilda_sim/ros_ws/install/final/share/final/hook/pythonpath.dsv'
+[6.995s] INFO:colcon.colcon_core.shell:Creating environment hook '/gobilda_sim/ros_ws/install/final/share/final/hook/pythonpath.sh'
+[6.997s] Level 1:colcon.colcon_core.environment:checking '/gobilda_sim/ros_ws/install/final/bin'
+[6.997s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(final)
+[6.998s] INFO:colcon.colcon_core.shell:Creating package script '/gobilda_sim/ros_ws/install/final/share/final/package.ps1'
+[6.999s] INFO:colcon.colcon_core.shell:Creating package descriptor '/gobilda_sim/ros_ws/install/final/share/final/package.dsv'
+[7.001s] INFO:colcon.colcon_core.shell:Creating package script '/gobilda_sim/ros_ws/install/final/share/final/package.sh'
+[7.002s] INFO:colcon.colcon_core.shell:Creating package script '/gobilda_sim/ros_ws/install/final/share/final/package.bash'
+[7.003s] INFO:colcon.colcon_core.shell:Creating package script '/gobilda_sim/ros_ws/install/final/share/final/package.zsh'
+[7.005s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/gobilda_sim/ros_ws/install/final/share/colcon-core/packages/final)
+[7.069s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/gobilda_sim/ros_ws/build/ros_gz_example_bringup': AMENT_PREFIX_PATH=/gobilda_sim/ros_ws/install/ros_gz_example_gazebo:/gobilda_sim/ros_ws/install/ros_gz_example_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/gobilda_sim/ros_ws/install/ros_gz_example_gazebo:/gobilda_sim/ros_ws/install/ros_gz_example_description:/opt/ros/humble IGN_GAZEBO_PLUGIN_PATH=/gobilda_sim/ros_ws/install/ros_gz_example_gazebo/lib/ros_gz_example_gazebo IGN_GAZEBO_RESOURCE_PATH=/gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/worlds:/gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/models /usr/bin/cmake --install /gobilda_sim/ros_ws/build/ros_gz_example_bringup
+[7.712s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ros_gz_example_bringup)
+[7.721s] Level 1:colcon.colcon_core.environment:checking '/gobilda_sim/ros_ws/install/ros_gz_example_bringup' for CMake module files
+[7.724s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/gobilda_sim/ros_ws/build/ros_gz_example_bringup' returned '0': AMENT_PREFIX_PATH=/gobilda_sim/ros_ws/install/ros_gz_example_gazebo:/gobilda_sim/ros_ws/install/ros_gz_example_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/gobilda_sim/ros_ws/install/ros_gz_example_gazebo:/gobilda_sim/ros_ws/install/ros_gz_example_description:/opt/ros/humble IGN_GAZEBO_PLUGIN_PATH=/gobilda_sim/ros_ws/install/ros_gz_example_gazebo/lib/ros_gz_example_gazebo IGN_GAZEBO_RESOURCE_PATH=/gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/worlds:/gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/models /usr/bin/cmake --install /gobilda_sim/ros_ws/build/ros_gz_example_bringup
+[7.725s] Level 1:colcon.colcon_core.environment:checking '/gobilda_sim/ros_ws/install/ros_gz_example_bringup' for CMake config files
+[7.726s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros_gz_example_bringup', 'cmake_prefix_path')
+[7.727s] INFO:colcon.colcon_core.shell:Creating environment hook '/gobilda_sim/ros_ws/install/ros_gz_example_bringup/share/ros_gz_example_bringup/hook/cmake_prefix_path.ps1'
+[7.738s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/gobilda_sim/ros_ws/install/ros_gz_example_bringup/share/ros_gz_example_bringup/hook/cmake_prefix_path.dsv'
+[7.754s] INFO:colcon.colcon_core.shell:Creating environment hook '/gobilda_sim/ros_ws/install/ros_gz_example_bringup/share/ros_gz_example_bringup/hook/cmake_prefix_path.sh'
+[7.771s] Level 1:colcon.colcon_core.environment:checking '/gobilda_sim/ros_ws/install/ros_gz_example_bringup/bin'
+[7.771s] Level 1:colcon.colcon_core.environment:checking '/gobilda_sim/ros_ws/install/ros_gz_example_bringup/lib/pkgconfig/ros_gz_example_bringup.pc'
+[7.772s] Level 1:colcon.colcon_core.environment:checking '/gobilda_sim/ros_ws/install/ros_gz_example_bringup/lib/python3.10/site-packages'
+[7.773s] Level 1:colcon.colcon_core.environment:checking '/gobilda_sim/ros_ws/install/ros_gz_example_bringup/bin'
+[7.774s] INFO:colcon.colcon_core.shell:Creating package script '/gobilda_sim/ros_ws/install/ros_gz_example_bringup/share/ros_gz_example_bringup/package.ps1'
+[7.778s] INFO:colcon.colcon_core.shell:Creating package descriptor '/gobilda_sim/ros_ws/install/ros_gz_example_bringup/share/ros_gz_example_bringup/package.dsv'
+[7.782s] INFO:colcon.colcon_core.shell:Creating package script '/gobilda_sim/ros_ws/install/ros_gz_example_bringup/share/ros_gz_example_bringup/package.sh'
+[7.788s] INFO:colcon.colcon_core.shell:Creating package script '/gobilda_sim/ros_ws/install/ros_gz_example_bringup/share/ros_gz_example_bringup/package.bash'
+[7.790s] INFO:colcon.colcon_core.shell:Creating package script '/gobilda_sim/ros_ws/install/ros_gz_example_bringup/share/ros_gz_example_bringup/package.zsh'
+[7.792s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/gobilda_sim/ros_ws/install/ros_gz_example_bringup/share/colcon-core/packages/ros_gz_example_bringup)
+[7.935s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ros_gz_example_bringup)
+[7.936s] Level 1:colcon.colcon_core.environment:checking '/gobilda_sim/ros_ws/install/ros_gz_example_bringup' for CMake module files
+[7.939s] Level 1:colcon.colcon_core.environment:checking '/gobilda_sim/ros_ws/install/ros_gz_example_bringup' for CMake config files
+[7.941s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros_gz_example_bringup', 'cmake_prefix_path')
+[7.942s] INFO:colcon.colcon_core.shell:Creating environment hook '/gobilda_sim/ros_ws/install/ros_gz_example_bringup/share/ros_gz_example_bringup/hook/cmake_prefix_path.ps1'
+[7.950s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/gobilda_sim/ros_ws/install/ros_gz_example_bringup/share/ros_gz_example_bringup/hook/cmake_prefix_path.dsv'
+[7.951s] INFO:colcon.colcon_core.shell:Creating environment hook '/gobilda_sim/ros_ws/install/ros_gz_example_bringup/share/ros_gz_example_bringup/hook/cmake_prefix_path.sh'
+[7.954s] Level 1:colcon.colcon_core.environment:checking '/gobilda_sim/ros_ws/install/ros_gz_example_bringup/bin'
+[7.954s] Level 1:colcon.colcon_core.environment:checking '/gobilda_sim/ros_ws/install/ros_gz_example_bringup/lib/pkgconfig/ros_gz_example_bringup.pc'
+[7.955s] Level 1:colcon.colcon_core.environment:checking '/gobilda_sim/ros_ws/install/ros_gz_example_bringup/lib/python3.10/site-packages'
+[7.955s] Level 1:colcon.colcon_core.environment:checking '/gobilda_sim/ros_ws/install/ros_gz_example_bringup/bin'
+[7.956s] INFO:colcon.colcon_core.shell:Creating package script '/gobilda_sim/ros_ws/install/ros_gz_example_bringup/share/ros_gz_example_bringup/package.ps1'
+[7.959s] INFO:colcon.colcon_core.shell:Creating package descriptor '/gobilda_sim/ros_ws/install/ros_gz_example_bringup/share/ros_gz_example_bringup/package.dsv'
+[7.961s] INFO:colcon.colcon_core.shell:Creating package script '/gobilda_sim/ros_ws/install/ros_gz_example_bringup/share/ros_gz_example_bringup/package.sh'
+[7.963s] INFO:colcon.colcon_core.shell:Creating package script '/gobilda_sim/ros_ws/install/ros_gz_example_bringup/share/ros_gz_example_bringup/package.bash'
+[7.968s] INFO:colcon.colcon_core.shell:Creating package script '/gobilda_sim/ros_ws/install/ros_gz_example_bringup/share/ros_gz_example_bringup/package.zsh'
+[7.971s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/gobilda_sim/ros_ws/install/ros_gz_example_bringup/share/colcon-core/packages/ros_gz_example_bringup)
+[7.973s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[7.974s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[7.974s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[7.975s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[8.010s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[8.010s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[8.011s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[8.011s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[8.016s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.Spawn.ExecFailed: /usr/bin/dbus-launch terminated abnormally without any error message
+[8.018s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[8.020s] INFO:colcon.colcon_core.shell:Creating prefix script '/gobilda_sim/ros_ws/install/local_setup.ps1'
+[8.046s] INFO:colcon.colcon_core.shell:Creating prefix util module '/gobilda_sim/ros_ws/install/_local_setup_util_ps1.py'
+[8.057s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/gobilda_sim/ros_ws/install/setup.ps1'
+[8.062s] INFO:colcon.colcon_core.shell:Creating prefix script '/gobilda_sim/ros_ws/install/local_setup.sh'
+[8.064s] INFO:colcon.colcon_core.shell:Creating prefix util module '/gobilda_sim/ros_ws/install/_local_setup_util_sh.py'
+[8.067s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/gobilda_sim/ros_ws/install/setup.sh'
+[8.071s] INFO:colcon.colcon_core.shell:Creating prefix script '/gobilda_sim/ros_ws/install/local_setup.bash'
+[8.076s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/gobilda_sim/ros_ws/install/setup.bash'
+[8.079s] INFO:colcon.colcon_core.shell:Creating prefix script '/gobilda_sim/ros_ws/install/local_setup.zsh'
+[8.081s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/gobilda_sim/ros_ws/install/setup.zsh'

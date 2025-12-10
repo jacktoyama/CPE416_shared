@@ -5,10 +5,17 @@ final/__init__.py
 final/final_control.py
 final/final_map.py
 final.egg-info/PKG-INFO
+final.egg-info/PKG-INFO:Zone.Identifier
 final.egg-info/SOURCES.txt
+final.egg-info/SOURCES.txt:Zone.Identifier
 final.egg-info/dependency_links.txt
+final.egg-info/dependency_links.txt:Zone.Identifier
 final.egg-info/entry_points.txt
+final.egg-info/entry_points.txt:Zone.Identifier
 final.egg-info/requires.txt
+final.egg-info/requires.txt:Zone.Identifier
 final.egg-info/top_level.txt
+final.egg-info/top_level.txt:Zone.Identifier
 final.egg-info/zip-safe
+final.egg-info/zip-safe:Zone.Identifier
 resource/final

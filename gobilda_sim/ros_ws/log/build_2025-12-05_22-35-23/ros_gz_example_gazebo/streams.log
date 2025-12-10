@@ -1,0 +1,29 @@
+[0.024s] Invoking command in '/gobilda_sim/ros_ws/build/ros_gz_example_gazebo': AMENT_PREFIX_PATH=/gobilda_sim/ros_ws/install/ros_gz_example_description CMAKE_PREFIX_PATH=/gobilda_sim/ros_ws/install/ros_gz_example_description IGN_GAZEBO_RESOURCE_PATH=/gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/models /usr/bin/cmake --build /gobilda_sim/ros_ws/build/ros_gz_example_gazebo -- -j16 -l16
+[0.244s] [ 50%] Built target BasicSystem
+[0.252s] [100%] Built target FullSystem
+[0.297s] Invoked command in '/gobilda_sim/ros_ws/build/ros_gz_example_gazebo' returned '0': AMENT_PREFIX_PATH=/gobilda_sim/ros_ws/install/ros_gz_example_description CMAKE_PREFIX_PATH=/gobilda_sim/ros_ws/install/ros_gz_example_description IGN_GAZEBO_RESOURCE_PATH=/gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/models /usr/bin/cmake --build /gobilda_sim/ros_ws/build/ros_gz_example_gazebo -- -j16 -l16
+[0.448s] Invoking command in '/gobilda_sim/ros_ws/build/ros_gz_example_gazebo': AMENT_PREFIX_PATH=/gobilda_sim/ros_ws/install/ros_gz_example_description CMAKE_PREFIX_PATH=/gobilda_sim/ros_ws/install/ros_gz_example_description IGN_GAZEBO_RESOURCE_PATH=/gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/models /usr/bin/cmake --install /gobilda_sim/ros_ws/build/ros_gz_example_gazebo
+[0.467s] -- Install configuration: ""
+[0.470s] -- Execute custom install script
+[0.470s] -- Up-to-date symlink: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/lib/ros_gz_example_gazebo/libBasicSystem.so
+[0.470s] -- Up-to-date symlink: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/lib/ros_gz_example_gazebo/libFullSystem.so
+[0.472s] -- Up-to-date symlink: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/worlds/diff_drive.sdf
+[0.473s] -- Up-to-date symlink: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/worlds/diff_drive.sdf:Zone.Identifier
+[0.474s] -- Up-to-date symlink: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/environment/ros_gz_example_gazebo.dsv
+[0.475s] -- Up-to-date symlink: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/environment/ros_gz_example_gazebo.sh
+[0.482s] -- Up-to-date symlink: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ament_index/resource_index/package_run_dependencies/ros_gz_example_gazebo
+[0.483s] -- Up-to-date symlink: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ament_index/resource_index/parent_prefix_path/ros_gz_example_gazebo
+[0.483s] -- Up-to-date symlink: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/environment/ament_prefix_path.sh
+[0.483s] -- Up-to-date symlink: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/environment/ament_prefix_path.dsv
+[0.484s] -- Up-to-date symlink: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/environment/path.sh
+[0.484s] -- Up-to-date symlink: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/environment/path.dsv
+[0.484s] -- Up-to-date symlink: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/local_setup.bash
+[0.484s] -- Up-to-date symlink: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/local_setup.sh
+[0.485s] -- Up-to-date symlink: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/local_setup.zsh
+[0.485s] -- Up-to-date symlink: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/local_setup.dsv
+[0.486s] -- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/package.dsv
+[0.517s] -- Up-to-date symlink: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ament_index/resource_index/packages/ros_gz_example_gazebo
+[0.518s] -- Up-to-date symlink: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/cmake/ros_gz_example_gazeboConfig.cmake
+[0.519s] -- Up-to-date symlink: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/cmake/ros_gz_example_gazeboConfig-version.cmake
+[0.520s] -- Up-to-date symlink: /gobilda_sim/ros_ws/install/ros_gz_example_gazebo/share/ros_gz_example_gazebo/package.xml
+[0.531s] Invoked command in '/gobilda_sim/ros_ws/build/ros_gz_example_gazebo' returned '0': AMENT_PREFIX_PATH=/gobilda_sim/ros_ws/install/ros_gz_example_description CMAKE_PREFIX_PATH=/gobilda_sim/ros_ws/install/ros_gz_example_description IGN_GAZEBO_RESOURCE_PATH=/gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/models /usr/bin/cmake --install /gobilda_sim/ros_ws/build/ros_gz_example_gazebo

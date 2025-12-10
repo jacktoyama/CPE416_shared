@@ -1,0 +1,23 @@
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /gobilda_sim/install/ros_gz_example_bringup/share/ros_gz_example_bringup/launch/diff_drive.launch.py
+-- Symlinking: /gobilda_sim/install/ros_gz_example_bringup/share/ros_gz_example_bringup/launch/diff_drive.launch.py:Zone.Identifier
+-- Symlinking: /gobilda_sim/install/ros_gz_example_bringup/share/ros_gz_example_bringup/config/diff_drive.rviz
+-- Symlinking: /gobilda_sim/install/ros_gz_example_bringup/share/ros_gz_example_bringup/config/diff_drive.rviz:Zone.Identifier
+-- Symlinking: /gobilda_sim/install/ros_gz_example_bringup/share/ros_gz_example_bringup/config/ros_gz_example_bridge.yaml
+-- Symlinking: /gobilda_sim/install/ros_gz_example_bringup/share/ros_gz_example_bringup/config/ros_gz_example_bridge.yaml:Zone.Identifier
+-- Symlinking: /gobilda_sim/install/ros_gz_example_bringup/share/ament_index/resource_index/package_run_dependencies/ros_gz_example_bringup
+-- Symlinking: /gobilda_sim/install/ros_gz_example_bringup/share/ament_index/resource_index/parent_prefix_path/ros_gz_example_bringup
+-- Symlinking: /gobilda_sim/install/ros_gz_example_bringup/share/ros_gz_example_bringup/environment/ament_prefix_path.sh
+-- Symlinking: /gobilda_sim/install/ros_gz_example_bringup/share/ros_gz_example_bringup/environment/ament_prefix_path.dsv
+-- Symlinking: /gobilda_sim/install/ros_gz_example_bringup/share/ros_gz_example_bringup/environment/path.sh
+-- Symlinking: /gobilda_sim/install/ros_gz_example_bringup/share/ros_gz_example_bringup/environment/path.dsv
+-- Symlinking: /gobilda_sim/install/ros_gz_example_bringup/share/ros_gz_example_bringup/local_setup.bash
+-- Symlinking: /gobilda_sim/install/ros_gz_example_bringup/share/ros_gz_example_bringup/local_setup.sh
+-- Symlinking: /gobilda_sim/install/ros_gz_example_bringup/share/ros_gz_example_bringup/local_setup.zsh
+-- Symlinking: /gobilda_sim/install/ros_gz_example_bringup/share/ros_gz_example_bringup/local_setup.dsv
+-- Symlinking: /gobilda_sim/install/ros_gz_example_bringup/share/ros_gz_example_bringup/package.dsv
+-- Symlinking: /gobilda_sim/install/ros_gz_example_bringup/share/ament_index/resource_index/packages/ros_gz_example_bringup
+-- Symlinking: /gobilda_sim/install/ros_gz_example_bringup/share/ros_gz_example_bringup/cmake/ros_gz_example_bringupConfig.cmake
+-- Symlinking: /gobilda_sim/install/ros_gz_example_bringup/share/ros_gz_example_bringup/cmake/ros_gz_example_bringupConfig-version.cmake
+-- Symlinking: /gobilda_sim/install/ros_gz_example_bringup/share/ros_gz_example_bringup/package.xml

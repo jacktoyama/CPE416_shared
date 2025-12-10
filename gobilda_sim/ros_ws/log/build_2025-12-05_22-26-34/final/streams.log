@@ -1,0 +1,20 @@
+[1.257s] Invoking command in '/gobilda_sim/ros_ws/build/final': PYTHONPATH=/gobilda_sim/ros_ws/build/final/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/gobilda_sim/ros_ws/install/final/lib/python3.10/site-packages: /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --editable --build-directory /gobilda_sim/ros_ws/build/final/build --no-deps symlink_data
+[1.847s] running develop
+[1.847s] /usr/lib/python3/dist-packages/setuptools/command/easy_install.py:158: EasyInstallDeprecationWarning: easy_install command is deprecated. Use build and pip and other standards-based tools.
+[1.847s]   warnings.warn(
+[2.031s] running egg_info
+[2.031s] writing final.egg-info/PKG-INFO
+[2.031s] writing dependency_links to final.egg-info/dependency_links.txt
+[2.031s] writing entry points to final.egg-info/entry_points.txt
+[2.031s] writing requirements to final.egg-info/requires.txt
+[2.031s] writing top-level names to final.egg-info/top_level.txt
+[2.035s] reading manifest file 'final.egg-info/SOURCES.txt'
+[2.038s] writing manifest file 'final.egg-info/SOURCES.txt'
+[2.044s] running build_ext
+[2.045s] Creating /gobilda_sim/ros_ws/install/final/lib/python3.10/site-packages/final.egg-link (link to .)
+[2.047s] Installing control script to /gobilda_sim/ros_ws/install/final/lib/final
+[2.047s] Installing map script to /gobilda_sim/ros_ws/install/final/lib/final
+[2.048s] 
+[2.048s] Installed /gobilda_sim/ros_ws/build/final
+[2.048s] running symlink_data
+[2.106s] Invoked command in '/gobilda_sim/ros_ws/build/final' returned '0': PYTHONPATH=/gobilda_sim/ros_ws/build/final/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/gobilda_sim/ros_ws/install/final/lib/python3.10/site-packages: /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --editable --build-directory /gobilda_sim/ros_ws/build/final/build --no-deps symlink_data

@@ -1,0 +1,20 @@
+[0.635s] Invoking command in '/gobilda_sim/build/final': PYTHONPATH=/gobilda_sim/build/final/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/gobilda_sim/install/final/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --editable --build-directory /gobilda_sim/build/final/build --no-deps symlink_data
+[0.869s] running develop
+[0.872s] /usr/lib/python3/dist-packages/setuptools/command/easy_install.py:158: EasyInstallDeprecationWarning: easy_install command is deprecated. Use build and pip and other standards-based tools.
+[0.872s]   warnings.warn(
+[1.024s] running egg_info
+[1.024s] writing final.egg-info/PKG-INFO
+[1.024s] writing dependency_links to final.egg-info/dependency_links.txt
+[1.025s] writing entry points to final.egg-info/entry_points.txt
+[1.025s] writing requirements to final.egg-info/requires.txt
+[1.025s] writing top-level names to final.egg-info/top_level.txt
+[1.029s] reading manifest file 'final.egg-info/SOURCES.txt'
+[1.030s] writing manifest file 'final.egg-info/SOURCES.txt'
+[1.032s] running build_ext
+[1.032s] Creating /gobilda_sim/install/final/lib/python3.10/site-packages/final.egg-link (link to .)
+[1.033s] Installing control script to /gobilda_sim/install/final/lib/final
+[1.034s] Installing map script to /gobilda_sim/install/final/lib/final
+[1.034s] 
+[1.034s] Installed /gobilda_sim/build/final
+[1.034s] running symlink_data
+[1.070s] Invoked command in '/gobilda_sim/build/final' returned '0': PYTHONPATH=/gobilda_sim/build/final/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/gobilda_sim/install/final/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --editable --build-directory /gobilda_sim/build/final/build --no-deps symlink_data

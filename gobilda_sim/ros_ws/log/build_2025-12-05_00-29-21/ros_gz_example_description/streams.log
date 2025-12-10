@@ -1,0 +1,27 @@
+[0.146s] Invoking command in '/gobilda_sim/ros_ws/build/ros_gz_example_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /gobilda_sim/ros_ws/build/ros_gz_example_description -- -j16 -l16
+[1.212s] Invoked command in '/gobilda_sim/ros_ws/build/ros_gz_example_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /gobilda_sim/ros_ws/build/ros_gz_example_description -- -j16 -l16
+[1.363s] Invoking command in '/gobilda_sim/ros_ws/build/ros_gz_example_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /gobilda_sim/ros_ws/build/ros_gz_example_description
+[1.385s] -- Install configuration: ""
+[1.389s] -- Execute custom install script
+[1.393s] -- Up-to-date symlink: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/models/diff_drive/model.config
+[1.395s] -- Up-to-date symlink: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/models/diff_drive/model.config:Zone.Identifier
+[1.395s] -- Up-to-date symlink: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/models/diff_drive/model.sdf
+[1.396s] -- Up-to-date symlink: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/models/diff_drive/model.sdf:Zone.Identifier
+[1.401s] -- Up-to-date symlink: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/environment/ros_gz_example_description.dsv
+[1.401s] -- Up-to-date symlink: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/environment/ros_gz_example_description.sh
+[1.402s] -- Up-to-date symlink: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ament_index/resource_index/package_run_dependencies/ros_gz_example_description
+[1.402s] -- Up-to-date symlink: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ament_index/resource_index/parent_prefix_path/ros_gz_example_description
+[1.405s] -- Up-to-date symlink: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/environment/ament_prefix_path.sh
+[1.414s] -- Up-to-date symlink: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/environment/ament_prefix_path.dsv
+[1.416s] -- Up-to-date symlink: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/environment/path.sh
+[1.417s] -- Up-to-date symlink: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/environment/path.dsv
+[1.418s] -- Up-to-date symlink: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/local_setup.bash
+[1.418s] -- Up-to-date symlink: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/local_setup.sh
+[1.418s] -- Up-to-date symlink: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/local_setup.zsh
+[1.419s] -- Up-to-date symlink: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/local_setup.dsv
+[1.419s] -- Symlinking: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/package.dsv
+[1.452s] -- Up-to-date symlink: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ament_index/resource_index/packages/ros_gz_example_description
+[1.456s] -- Up-to-date symlink: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/cmake/ros_gz_example_descriptionConfig.cmake
+[1.457s] -- Up-to-date symlink: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/cmake/ros_gz_example_descriptionConfig-version.cmake
+[1.457s] -- Up-to-date symlink: /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/package.xml
+[1.464s] Invoked command in '/gobilda_sim/ros_ws/build/ros_gz_example_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /gobilda_sim/ros_ws/build/ros_gz_example_description

@@ -27,7 +27,7 @@ from geometry_msgs.msg import Pose, Point, Quaternion
 # colcon build --symlink-install
 # source install/setup.bash
 # source /opt/ros/humble/setup.bash
-# ros2 run project_1 obstacle_layer
+# ros2 run final map
 
 class LocalCostmap(Node):
     def __init__(self):
@@ -122,6 +122,18 @@ class LocalCostmap(Node):
         self.last_scan = msg
         self.build_occupancy_grid()
 
+    
+    def fill_area(self, x_initial, y_initial, x_final, y_final):
+        x_initial = np.clip(x_initial, 0, 299)
+        y_initial = np.clip(y_initial, 0, 299)
+        x_final = np.clip(x_final, 0, 299)
+        y_final = np.clip(y_final, 0, 299)
+
+        x_start, x_end = sorted([x_initial, x_final])
+        y_start, y_end = sorted([y_initial, y_final])
+
+        self.cell_2d_array[y_start:y_end+1, x_start:x_end+1] = 100
+
     ''' Build and Publish the Occupancy Grid from the most recent LiDAR Scan '''
     def build_occupancy_grid(self):
         if self.last_scan is None:
@@ -169,15 +181,17 @@ class LocalCostmap(Node):
                     print("obstacle added to array")
                     self.cell_2d_array[y_cell, x_cell] = self.OCCUPIED
                     # Mark the endpoint as obstacle
-                #    self.cell_2d_array[x_cell, y_cell] = self.OCCUPIED
         
+        #self.fill_area(210, 135, 230, 165)
+
+
         # Flatten and convert to list for publishing
         flattened = self.cell_2d_array.flatten()
         self.publish_map.data = [int(x) for x in flattened]
         
         # Update and publish
         self.publish_map.header.stamp = self.get_clock().now().to_msg()
-        self.publish_map.header.frame_id = 'diff_drive/rplidar_link'
+        self.publish_map.header.frame_id = 'diff_drive/lidar_link'
         self.publisher_.publish(self.publish_map)
 
 

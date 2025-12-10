@@ -1,0 +1,16 @@
+running develop
+running egg_info
+writing final.egg-info/PKG-INFO
+writing dependency_links to final.egg-info/dependency_links.txt
+writing entry points to final.egg-info/entry_points.txt
+writing requirements to final.egg-info/requires.txt
+writing top-level names to final.egg-info/top_level.txt
+reading manifest file 'final.egg-info/SOURCES.txt'
+writing manifest file 'final.egg-info/SOURCES.txt'
+running build_ext
+Creating /gobilda_sim/ros_ws/install/final/lib/python3.10/site-packages/final.egg-link (link to .)
+Installing control script to /gobilda_sim/ros_ws/install/final/lib/final
+Installing map script to /gobilda_sim/ros_ws/install/final/lib/final
+
+Installed /gobilda_sim/ros_ws/build/final
+running symlink_data

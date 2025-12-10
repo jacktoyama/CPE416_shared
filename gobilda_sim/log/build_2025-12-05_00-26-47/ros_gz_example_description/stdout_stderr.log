@@ -1,0 +1,23 @@
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /gobilda_sim/install/ros_gz_example_description/share/ros_gz_example_description/models/diff_drive/model.config
+-- Symlinking: /gobilda_sim/install/ros_gz_example_description/share/ros_gz_example_description/models/diff_drive/model.config:Zone.Identifier
+-- Symlinking: /gobilda_sim/install/ros_gz_example_description/share/ros_gz_example_description/models/diff_drive/model.sdf
+-- Symlinking: /gobilda_sim/install/ros_gz_example_description/share/ros_gz_example_description/models/diff_drive/model.sdf:Zone.Identifier
+-- Symlinking: /gobilda_sim/install/ros_gz_example_description/share/ros_gz_example_description/environment/ros_gz_example_description.dsv
+-- Symlinking: /gobilda_sim/install/ros_gz_example_description/share/ros_gz_example_description/environment/ros_gz_example_description.sh
+-- Symlinking: /gobilda_sim/install/ros_gz_example_description/share/ament_index/resource_index/package_run_dependencies/ros_gz_example_description
+-- Symlinking: /gobilda_sim/install/ros_gz_example_description/share/ament_index/resource_index/parent_prefix_path/ros_gz_example_description
+-- Symlinking: /gobilda_sim/install/ros_gz_example_description/share/ros_gz_example_description/environment/ament_prefix_path.sh
+-- Symlinking: /gobilda_sim/install/ros_gz_example_description/share/ros_gz_example_description/environment/ament_prefix_path.dsv
+-- Symlinking: /gobilda_sim/install/ros_gz_example_description/share/ros_gz_example_description/environment/path.sh
+-- Symlinking: /gobilda_sim/install/ros_gz_example_description/share/ros_gz_example_description/environment/path.dsv
+-- Symlinking: /gobilda_sim/install/ros_gz_example_description/share/ros_gz_example_description/local_setup.bash
+-- Symlinking: /gobilda_sim/install/ros_gz_example_description/share/ros_gz_example_description/local_setup.sh
+-- Symlinking: /gobilda_sim/install/ros_gz_example_description/share/ros_gz_example_description/local_setup.zsh
+-- Symlinking: /gobilda_sim/install/ros_gz_example_description/share/ros_gz_example_description/local_setup.dsv
+-- Symlinking: /gobilda_sim/install/ros_gz_example_description/share/ros_gz_example_description/package.dsv
+-- Symlinking: /gobilda_sim/install/ros_gz_example_description/share/ament_index/resource_index/packages/ros_gz_example_description
+-- Symlinking: /gobilda_sim/install/ros_gz_example_description/share/ros_gz_example_description/cmake/ros_gz_example_descriptionConfig.cmake
+-- Symlinking: /gobilda_sim/install/ros_gz_example_description/share/ros_gz_example_description/cmake/ros_gz_example_descriptionConfig-version.cmake
+-- Symlinking: /gobilda_sim/install/ros_gz_example_description/share/ros_gz_example_description/package.xml

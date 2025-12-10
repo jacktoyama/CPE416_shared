@@ -1,5 +1,7 @@
 /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/models/diff_drive/model.config
+/gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/models/diff_drive/model.config:Zone.Identifier
 /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/models/diff_drive/model.sdf
+/gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/models/diff_drive/model.sdf:Zone.Identifier
 /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/environment/ros_gz_example_description.dsv
 /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ros_gz_example_description/environment/ros_gz_example_description.sh
 /gobilda_sim/ros_ws/install/ros_gz_example_description/share/ament_index/resource_index/package_run_dependencies/ros_gz_example_description

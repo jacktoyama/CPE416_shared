@@ -55,6 +55,7 @@ class BumpAndGoNode(Node):
         # turning stuff
         self.clear_dist = 1.8  # how clear
         self.turn_speed = 0.5 # turn
+        self.turn_speed_negative = -0.5 # turn
         self.clear_hits_needed = 1 # make sure its clear
         self.clear_hits = 0
 
@@ -75,6 +76,8 @@ class BumpAndGoNode(Node):
 
         #Initialize new array
         self.grid_2d = np.full((300, 300), -1, dtype=np.int8)
+        
+        self.stage = 1
 
     def on_scan(self, msg: LaserScan):
 
@@ -166,12 +169,24 @@ class BumpAndGoNode(Node):
         ts.header.stamp = self.get_clock().now().to_msg()
         ts.header.frame_id = 'base_link'
 
+        farbox = self.area_has_100(210, 135, 230, 165)
+        closebox = self.area_has_100(160, 135, 180, 165)
+
         if self.state == 'forward':
-            
-            if self.area_has_100(210, 135, 230, 165):
+
+            if farbox and self.stage == 1:
                 ts.twist.linear.x = 0.0 
                 ts.twist.angular.z = 0.0
                 self.state = 'turn'
+                self.stage = 2
+                self.back_start_time = self.get_clock().now()
+                self.get_logger().info(f'Blocked: front_min={self.front_min:.2f} m -> STOP')
+
+            if closebox:
+                ts.twist.linear.x = 0.0 
+                ts.twist.angular.z = 0.0
+                self.state = 'turn'
+                self.stage = 4
                 self.back_start_time = self.get_clock().now()
                 self.get_logger().info(f'Blocked: front_min={self.front_min:.2f} m -> STOP')
 
@@ -206,13 +221,22 @@ class BumpAndGoNode(Node):
                 self.get_logger().info(f'backing up ({elapsed:.2f}s)')
 
         elif self.state == 'turn':
-            if not self.area_has_100(210, 135, 230, 165):
+            self.direction = 'angled'
+            if not farbox and self.stage == 2:
                 self.state = 'forward'
+                self.stage = 3
+                self.get_logger().info('moving forward')
+            elif not farbox and self.stage == 4:
+                self.state = 'forward'
+                self.stage = 5
                 self.get_logger().info('moving forward')
             else:
                 ts.twist.linear.x = 0.0
-                ts.twist.angular.z = self.turn_speed
-                self.get_logger().info(f'turning')
+                if self.stage == 2:
+                    ts.twist.angular.z = self.turn_speed
+                elif self.stage == 4:
+                    ts.twist.angular.z = self.turn_speed_negative
+                self.get_logger().info(f'turning counter-clockwise')
         elif self.state == 'stop':
             ts.twist.linear.x = 0.0
             ts.twist.angular.z = 0.0

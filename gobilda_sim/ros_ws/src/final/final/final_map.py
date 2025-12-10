@@ -182,7 +182,7 @@ class LocalCostmap(Node):
                     self.cell_2d_array[y_cell, x_cell] = self.OCCUPIED
                     # Mark the endpoint as obstacle
         
-        #self.fill_area(210, 135, 230, 165)
+        #self.fill_area(160, 135, 180, 165)
 
 
         # Flatten and convert to list for publishing

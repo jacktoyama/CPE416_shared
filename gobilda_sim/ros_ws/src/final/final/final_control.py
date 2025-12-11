@@ -101,6 +101,23 @@ class BumpAndGoNode(Node):
         # Return True if ANY cell equals 100
         return np.any(region == 100)
 
+    def all_cells_negative_one(self, x_initial, y_initial, x_final, y_final):
+        # Clamp coordinates to grid bounds
+        x_initial = np.clip(x_initial, 0, 299)
+        y_initial = np.clip(y_initial, 0, 299)
+        x_final = np.clip(x_final, 0, 299)
+        y_final = np.clip(y_final, 0, 299)
+
+        # Ensure correct ordering
+        x_min, x_max = sorted([x_initial, x_final])
+        y_min, y_max = sorted([y_initial, y_final])
+
+        # Extract region
+        region = self.grid_2d[y_min:y_max+1, x_min:x_max+1]
+
+        # Check if all values are -1
+        return np.all(region == -1)
+
     def sector_min(self, scan, deg_half_width, center_rad=0.0):
 
         # return min value
@@ -117,6 +134,43 @@ class BumpAndGoNode(Node):
 
         vals = [r for r in scan.ranges[i0:i1+1] if scan.range_min < r < scan.range_max]
         return min(vals) if vals else float('inf')
+
+        # helper to get left and right distances for the hallway centering
+    def side_distances(self):
+        scan = self.last_scan
+        if scan is None:
+            return float('inf'), float('inf')
+
+        # lidar yaw offset is already in front_center_rad (-30deg)
+        left_center = self.front_center_rad + math.pi / 2.0
+        right_center = self.front_center_rad - math.pi / 2.0
+
+        half_width_deg = 25.0
+
+        left_dist = self.sector_min(scan, half_width_deg, left_center)
+        right_dist = self.sector_min(scan, half_width_deg, right_center)
+
+        return left_dist, right_dist
+        # helper to get angular command to center in hallway
+    def center_angular_cmd(self, left_dist, right_dist):
+        max_side = 6.0
+        if not math.isfinite(left_dist):
+            left_dist = max_side
+        if not math.isfinite(right_dist):
+            right_dist = max_side
+
+        # lidar is ~0.15m to the right of robot center
+        d = 0.15
+        bias = 2.0 * d # at true center, L - R ≈ bias
+
+        err = (left_dist - right_dist) - bias
+
+        k_p = 0.3
+        w = k_p * err
+
+        # clamp
+        w = max(min(w, 0.6), -0.6)
+        return w
 
     def map_callback(self, msg: OccupancyGrid):
         width = msg.info.width      # number of columns
@@ -169,8 +223,14 @@ class BumpAndGoNode(Node):
         ts.header.stamp = self.get_clock().now().to_msg()
         ts.header.frame_id = 'base_link'
 
-        farbox = self.area_has_100(210, 135, 230, 165)
-        closebox = self.area_has_100(160, 135, 180, 165)
+        farbox = self.area_has_100(170, 146, 172, 154)
+        closebox = self.area_has_100(151, 146, 160, 154)
+
+        if farbox:
+            self.get_logger().info('obstacle detected in farbox')
+        
+        if closebox:
+            self.get_logger().info('obstacle detected in closebox')
 
         if self.state == 'forward':
 
@@ -179,46 +239,23 @@ class BumpAndGoNode(Node):
                 ts.twist.angular.z = 0.0
                 self.state = 'turn'
                 self.stage = 2
-                self.back_start_time = self.get_clock().now()
-                self.get_logger().info(f'Blocked: front_min={self.front_min:.2f} m -> STOP')
+                #self.get_logger().info(f'Blocked: front_min={self.front_min:.2f} m -> STOP')
 
-            if closebox:
+            elif closebox and self.stage == 3:
                 ts.twist.linear.x = 0.0 
                 ts.twist.angular.z = 0.0
                 self.state = 'turn'
                 self.stage = 4
-                self.back_start_time = self.get_clock().now()
-                self.get_logger().info(f'Blocked: front_min={self.front_min:.2f} m -> STOP')
+                self.get_logger().info('state 4 activated')
+                #self.get_logger().info(f'Blocked: front_min={self.front_min:.2f} m -> STOP')
 
             else:
+                left_dist, right_dist = self.side_distances()
+                w_center = self.center_angular_cmd(left_dist, right_dist)
 
                 ts.twist.linear.x = 0.75 # forward 0.75m/s
-                ts.twist.angular.z = 0.0
-                self.get_logger().info('moving forward')
-
-        elif self.state == 'back':
-            elapsed = (self.get_clock().now() - self.back_start_time).nanoseconds / 1e9
-            if have_scan: 
-                rear_min = self.sector_min(self.last_scan, self.rear_deg, self.rear_center_rad)
-                self.get_logger().info(f'rear_min: {rear_min:.2f} m')
-            else:
-                rear_min = float('inf')
-            if elapsed >= self.back_time_sec or (rear_min <= self.rear_block_dist):
-                self.state = 'turn'
-                self.clear_hits = 0
-                ts.twist.linear.x = 0.0
-                ts.twist.angular.z = 0.0
-
-                if rear_min <= self.rear_block_dist:
-                    self.get_logger().info('back blocked, turn')
-                else:
-                    self.get_logger().info('done backing, now turn')
-                self.get_logger().info('turning')
-
-            else:
-                ts.twist.linear.x = -0.35 # reverse speed
-                ts.twist.angular.z = 0.0
-                self.get_logger().info(f'backing up ({elapsed:.2f}s)')
+                ts.twist.angular.z = w_center
+                self.get_logger().info(f'forward center: L={left_dist:.2f} R={right_dist:.2f} w={w_center:.2f}')
 
         elif self.state == 'turn':
             self.direction = 'angled'
@@ -226,17 +263,20 @@ class BumpAndGoNode(Node):
                 self.state = 'forward'
                 self.stage = 3
                 self.get_logger().info('moving forward')
-            elif not farbox and self.stage == 4:
+            elif not farbox and self.stage == 4 and not self.all_cells_negative_one(170, 146, 172, 154):
                 self.state = 'forward'
                 self.stage = 5
-                self.get_logger().info('moving forward')
+                self.get_logger().info('state 5 activated')
             else:
                 ts.twist.linear.x = 0.0
                 if self.stage == 2:
                     ts.twist.angular.z = self.turn_speed
+                    self.get_logger().info(f'turning counter-clockwise')
+
                 elif self.stage == 4:
                     ts.twist.angular.z = self.turn_speed_negative
-                self.get_logger().info(f'turning counter-clockwise')
+                    self.get_logger().info(f'turning clockwise')
+
         elif self.state == 'stop':
             ts.twist.linear.x = 0.0
             ts.twist.angular.z = 0.0
@@ -261,6 +301,3 @@ def main():
         node.destroy_node()
 
         rclpy.shutdown()
-
-
-
